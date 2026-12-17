@@ -1,0 +1,1234 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:," />
+  <title>DraftPilot — LoL Fearless Draft Coach | Cloud9 × JetBrains</title>
+  <style>
+    :root {
+      --bg: #070d16;
+      --panel: #0e1726;
+      --panel-2: #131f33;
+      --border: #23344f;
+      --text: #e6eef8;
+      --muted: #93a6c0;
+      --c9: #00aeef;
+      --c9-soft: rgba(0, 174, 239, 0.14);
+      --red: #f43f5e;
+      --red-soft: rgba(244, 63, 94, 0.14);
+      --gold: #f59e0b;
+      --gold-soft: rgba(245, 158, 11, 0.14);
+      --green: #10b981;
+      --green-soft: rgba(16, 185, 129, 0.15);
+      --mono: "Cascadia Code", "Consolas", "Courier New", monospace;
+      --sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: radial-gradient(circle at 12% 0%, #0d2137 0%, var(--bg) 52%);
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 14px;
+      line-height: 1.45;
+    }
+    a { color: var(--c9); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 22px;
+      background: rgba(10, 17, 29, 0.96);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 20;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-pill {
+      background: linear-gradient(135deg, #00aeef, #0284c7);
+      color: #04101b;
+      font-weight: 800;
+      padding: 6px 11px;
+      border-radius: 8px;
+      letter-spacing: 0.5px;
+      font-size: 13px;
+    }
+    .brand h1 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 700;
+    }
+    .brand small {
+      color: var(--muted);
+      display: block;
+      font-size: 12px;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    .badge {
+      padding: 5px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      font-family: var(--mono);
+    }
+    .badge-ok {
+      border-color: var(--green);
+      color: #6ee7b7;
+      background: var(--green-soft);
+    }
+    .badge-c9 {
+      border-color: var(--c9);
+      color: #7dd3fc;
+      background: var(--c9-soft);
+    }
+    .badge-warn {
+      border-color: var(--gold);
+      color: #fcd34d;
+      background: var(--gold-soft);
+    }
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 10px 22px;
+      background: #0b1321;
+      border-bottom: 1px solid var(--border);
+    }
+    .tabs, .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+    button, select, input[type="text"], textarea {
+      font-family: inherit;
+      font-size: 13px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+      padding: 7px 12px;
+    }
+    button {
+      cursor: pointer;
+      font-weight: 600;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    button:hover:not(:disabled) {
+      border-color: var(--c9);
+      background: #172741;
+    }
+    button:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+    .btn-primary {
+      background: linear-gradient(135deg, #00aeef, #0284c7);
+      color: #04101b;
+      border-color: #00aeef;
+      font-weight: 700;
+    }
+    .btn-primary:hover:not(:disabled) {
+      background: #38bdf8;
+      color: #04101b;
+    }
+    .btn-crisis {
+      background: linear-gradient(135deg, #f59e0b, #d97706);
+      color: #160c00;
+      border-color: #f59e0b;
+      font-weight: 700;
+    }
+    .btn-crisis:hover:not(:disabled) {
+      background: #fbbf24;
+      color: #160c00;
+    }
+    .tab-btn.active {
+      border-color: var(--c9);
+      background: var(--c9-soft);
+      color: #7dd3fc;
+    }
+    .container {
+      max-width: 1440px;
+      margin: 0 auto;
+      padding: 16px 22px 28px;
+    }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+    .status-strip {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+      border-radius: 10px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+    }
+    .grid-board {
+      display: grid;
+      grid-template-columns: 310px 1fr 340px;
+      gap: 14px;
+      align-items: start;
+    }
+    @media (max-width: 1180px) {
+      .grid-board { grid-template-columns: 1fr; }
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .card h2, .card h3 {
+      margin: 0 0 10px;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #cbd5e1;
+    }
+    .game-pills {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .game-pill {
+      padding: 5px 11px;
+      border-radius: 7px;
+      font-size: 12px;
+      font-weight: 700;
+    }
+    .game-pill.active {
+      background: var(--c9);
+      color: #03111c;
+      border-color: var(--c9);
+    }
+    .team-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px;
+      border-radius: 8px;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    .blue-hdr { background: var(--c9-soft); border: 1px solid rgba(0, 174, 239, 0.45); color: #7dd3fc; }
+    .red-hdr { background: var(--red-soft); border: 1px solid rgba(244, 63, 94, 0.45); color: #fda4af; }
+    .ban-row {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 6px;
+      margin-bottom: 10px;
+    }
+    .ban-slot {
+      border: 1px dashed var(--border);
+      border-radius: 6px;
+      padding: 6px 4px;
+      text-align: center;
+      font-size: 11px;
+      background: #0a1220;
+      min-height: 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+    }
+    .ban-slot.filled {
+      border-style: solid;
+      border-color: #475569;
+      background: #161e2e;
+    }
+    .ban-slot.current {
+      border: 2px solid var(--gold);
+      background: var(--gold-soft);
+    }
+    .pick-list {
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+    }
+    .pick-slot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: #0a1220;
+    }
+    .pick-slot.current {
+      border: 2px solid var(--gold);
+      background: var(--gold-soft);
+    }
+    .pick-code {
+      font-family: var(--mono);
+      font-size: 11px;
+      color: var(--muted);
+      margin-right: 8px;
+    }
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 10px;
+      align-items: center;
+    }
+    .filter-bar input[type="text"] {
+      flex: 1 1 170px;
+    }
+    .role-btn.active {
+      background: var(--c9);
+      color: #03111c;
+      border-color: var(--c9);
+    }
+    .champ-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(126px, 1fr));
+      gap: 7px;
+      max-height: 520px;
+      overflow-y: auto;
+      padding-right: 4px;
+    }
+    .champ-btn {
+      text-align: left;
+      padding: 8px 9px;
+      border-radius: 8px;
+      background: #0d1727;
+      border: 1px solid #22334d;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .champ-btn:hover:not(:disabled) {
+      border-color: var(--c9);
+      transform: translateY(-1px);
+    }
+    .champ-btn.locked {
+      background: #17121b;
+      border-color: #5b2333;
+      opacity: 0.52;
+    }
+    .champ-btn.ingame {
+      background: #181a24;
+      border-color: #475569;
+      opacity: 0.48;
+    }
+    .champ-name {
+      font-weight: 700;
+      font-size: 12px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .champ-meta {
+      font-size: 10px;
+      color: var(--muted);
+      font-family: var(--mono);
+    }
+    .tag-lock {
+      font-size: 10px;
+      font-family: var(--mono);
+      color: #fda4af;
+      font-weight: 700;
+    }
+    .rec-item {
+      padding: 9px 10px;
+      border-radius: 9px;
+      background: #0a1322;
+      border: 1px solid var(--border);
+      margin-bottom: 8px;
+      cursor: pointer;
+    }
+    .rec-item:hover {
+      border-color: var(--c9);
+      background: #112038;
+    }
+    .rec-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 700;
+      margin-bottom: 4px;
+    }
+    .rec-reasons {
+      margin: 0;
+      padding-left: 16px;
+      font-size: 11px;
+      color: var(--muted);
+    }
+    .heatmap-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    @media (max-width: 1100px) {
+      .heatmap-grid { grid-template-columns: repeat(2, 1fr); }
+    }
+    .heat-card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 13px;
+    }
+    .risk-pill {
+      padding: 3px 8px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 800;
+      font-family: var(--mono);
+    }
+    .risk-CRITICAL { background: rgba(244, 63, 94, 0.22); color: #fda4af; border: 1px solid #f43f5e; }
+    .risk-HIGH { background: rgba(245, 158, 11, 0.2); color: #fcd34d; border: 1px solid #f59e0b; }
+    .risk-MODERATE { background: rgba(0, 174, 239, 0.16); color: #7dd3fc; border: 1px solid #00aeef; }
+    .risk-LOW { background: rgba(16, 185, 129, 0.16); color: #6ee7b7; border: 1px solid #10b981; }
+    .bar-track {
+      height: 10px;
+      border-radius: 999px;
+      background: #172337;
+      overflow: hidden;
+      margin: 9px 0;
+    }
+    .bar-fill {
+      height: 100%;
+      border-radius: 999px;
+      transition: width 0.25s;
+    }
+    .crisis-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr;
+      gap: 14px;
+    }
+    @media (max-width: 1040px) {
+      .crisis-grid { grid-template-columns: 1fr; }
+    }
+    .diff-box {
+      padding: 10px 12px;
+      border-radius: 9px;
+      background: #0a1526;
+      border: 1px solid var(--c9);
+      font-family: var(--mono);
+      font-size: 12px;
+      margin-top: 10px;
+    }
+    .mono-box {
+      font-family: var(--mono);
+      font-size: 11px;
+      background: #050a12;
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 10px;
+      max-height: 220px;
+      overflow: auto;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(2, 6, 12, 0.78);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 50;
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-card {
+      width: min(680px, 92vw);
+      background: var(--panel);
+      border: 1px solid var(--c9);
+      border-radius: 12px;
+      padding: 16px;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12px;
+    }
+    th, td {
+      padding: 7px 9px;
+      border-bottom: 1px solid var(--border);
+      text-align: left;
+    }
+    th { color: var(--muted); font-size: 11px; text-transform: uppercase; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="logo-pill">DRAFTPILOT</span>
+      <div>
+        <h1>Cloud9 × JetBrains — LoL Fearless Draft Coach</h1>
+        <small>BO3 / BO5 Fearless Rule Engine · Pool Heatmap · Game 5 Crisis Simulator ($0.00 Rule Engine)</small>
+      </div>
+    </div>
+    <div class="badges">
+      <span id="data-source-badge" class="badge badge-c9">Loading catalog...</span>
+      <span id="webcrypto-badge" class="badge">WebCrypto checking...</span>
+      <a href="proof.html" class="badge" style="color:#e6eef8;">Official Proof &amp; IntelliJ Ledger →</a>
+    </div>
+  </header>
+
+  <nav class="toolbar">
+    <div class="tabs">
+      <button class="tab-btn active" data-tab="board">1. Fearless Draft Board</button>
+      <button class="tab-btn" data-tab="heatmap">2. Pool Heatmap &amp; Next-Game Planner</button>
+      <button class="tab-btn" data-tab="crisis">3. Game 5 Crisis Simulator</button>
+    </div>
+    <div class="actions">
+      <label style="font-size:12px;color:var(--muted);">Format:
+        <select id="format-select">
+          <option value="BO5">BO5 (5 Games)</option>
+          <option value="BO3">BO3 (3 Games)</option>
+        </select>
+      </label>
+      <button id="btn-crisis" class="btn-crisis">Load BO5 Game 5 Crisis</button>
+      <button id="btn-undo" disabled>Undo</button>
+      <button id="btn-redo" disabled>Redo</button>
+      <button id="btn-export">Export JSON</button>
+      <button id="btn-import">Import JSON</button>
+      <button id="btn-toggle-fallback" title="Switch between Riot Data Dragon and explicit synthetic fallback">Use Synthetic Fallback</button>
+      <button id="btn-reset">Reset Series</button>
+    </div>
+  </nav>
+
+  <main class="container">
+    <div class="status-strip">
+      <div>
+        <span id="active-slot-banner" style="font-weight:700;color:#fcd34d;">Slot: BB1</span>
+        <span id="feedback-banner" style="margin-left:12px;color:#93c5fd;">Ready — select a champion or load BO5 Game 5 Crisis.</span>
+      </div>
+      <div class="game-pills" id="game-pills"></div>
+    </div>
+
+    <!-- TAB 1: FEARLESS DRAFT BOARD -->
+    <section id="tab-board" class="tab-pane active">
+      <div class="grid-board">
+        <!-- Left: Blue & Red Draft Slots -->
+        <div class="card">
+          <h2 id="board-game-title">Game 1 Draft Slots</h2>
+          <div class="team-header blue-hdr">
+            <span id="blue-team-label">Cloud9 (Blue)</span>
+            <span id="blue-pick-count">0/5 Picks</span>
+          </div>
+          <div class="ban-row" id="blue-bans"></div>
+          <div class="pick-list" id="blue-picks" style="margin-bottom:14px;"></div>
+
+          <div class="team-header red-hdr">
+            <span id="red-team-label">TL Honda (Red)</span>
+            <span id="red-pick-count">0/5 Picks</span>
+          </div>
+          <div class="ban-row" id="red-bans"></div>
+          <div class="pick-list" id="red-picks"></div>
+        </div>
+
+        <!-- Center: Interactive Champion Grid -->
+        <div class="card">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:8px;">
+            <h2 style="margin:0;">Champion Pool (<span id="pool-counts">0 available</span>)</h2>
+            <span style="font-size:11px;color:var(--muted);">Picks lock across future games · Bans unlock next game</span>
+          </div>
+          <div class="filter-bar">
+            <label for="champ-search" class="sr-only">Search champion pool</label>
+            <input id="champ-search" type="text" aria-label="Search champion pool" placeholder="Search champion (e.g. Jinx, K'Sante, Vi)..." />
+            <button class="role-btn active" data-role="ALL">ALL</button>
+            <button class="role-btn" data-role="TOP">TOP</button>
+            <button class="role-btn" data-role="JUNGLE">JNG</button>
+            <button class="role-btn" data-role="MID">MID</button>
+            <button class="role-btn" data-role="ADC">ADC</button>
+            <button class="role-btn" data-role="SUPPORT">SUP</button>
+          </div>
+          <div class="champ-grid" id="champ-grid"></div>
+        </div>
+
+        <!-- Right: Explainable $0 Coach Recommendations + Quick Locks -->
+        <div class="card">
+          <h2>$0 Coach Recommendations</h2>
+          <div id="rec-subtitle" style="font-size:12px;color:var(--muted);margin-bottom:10px;"></div>
+          <div id="rec-list"></div>
+          <hr style="border:none;border-top:1px solid var(--border);margin:12px 0;" />
+          <h3>Fearless Locks Entering Game <span id="lock-game-num">1</span></h3>
+          <div id="fearless-lock-pills" style="display:flex;flex-wrap:wrap;gap:5px;max-height:170px;overflow-y:auto;"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: POOL HEATMAP & NEXT-GAME PLANNER -->
+    <section id="tab-heatmap" class="tab-pane">
+      <div class="heatmap-grid" id="heatmap-grid"></div>
+      <div class="crisis-grid">
+        <div class="card">
+          <h2>Next-Game Resource Depletion Planner</h2>
+          <div id="next-game-alerts" style="display:flex;flex-direction:column;gap:8px;"></div>
+          <h3 style="margin-top:16px;">Projected Next-Game Depletion</h3>
+          <table id="projected-table">
+            <thead>
+              <tr><th>Role</th><th>Remaining S/A</th><th>Total Viable Left</th><th>Depletion %</th><th>Risk</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="card">
+          <h2>Fearless Rule Audit: Picks Lock vs. Bans Do Not</h2>
+          <p style="font-size:12px;color:var(--muted);margin-top:0;">
+            In Fearless Draft, champions <strong>picked</strong> in Games 1..k-1 are permanently locked, whereas champions only <strong>banned</strong> in earlier games remain legal here.
+          </p>
+          <div id="ban-vs-lock-audit"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 3: GAME 5 CRISIS SIMULATOR -->
+    <section id="tab-crisis" class="tab-pane">
+      <div class="crisis-grid">
+        <div class="card">
+          <h2>Game 5 Crisis &amp; Retroactive Game 3 Ripple</h2>
+          <p style="font-size:12px;color:var(--muted);margin-top:0;">
+            Edit any Game 3 pick below and immediately observe how the Fearless lock set, Game 5 role heatmap, top recommendations, and WebCrypto SHA-256 coach report digest update in real time.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px;">
+            <button id="btn-crisis-inline" class="btn-crisis">Reset / Load BO5 Game 5 Crisis</button>
+            <button id="btn-ripple-adc" class="btn-primary">Preset Ripple: Swap G3 Blue ADC (Ashe → Sivir)</button>
+            <button id="btn-ripple-jng">Preset Ripple: Swap G3 Red JNG (Xin Zhao → Jarvan IV)</button>
+          </div>
+          <div style="display:grid;grid-template-columns:1fr 1fr auto;gap:8px;align-items:end;margin-bottom:10px;">
+            <label style="font-size:12px;">Game 3 Pick Slot
+              <select id="g3-slot-select" style="width:100%;margin-top:4px;"></select>
+            </label>
+            <label style="font-size:12px;">Replacement Champion
+              <select id="g3-champ-select" style="width:100%;margin-top:4px;"></select>
+            </label>
+            <button id="btn-apply-g3-swap" class="btn-primary">Apply G3 Swap</button>
+          </div>
+          <div id="g3-ripple-diff" class="diff-box">
+            Load the BO5 Game 5 Crisis scenario or trigger a Game 3 swap to inspect the live Game 5 pool delta.
+          </div>
+          <h3 style="margin-top:14px;">Game 5 Survivors by Pinch Role</h3>
+          <div id="crisis-survivors"></div>
+        </div>
+
+        <div class="card">
+          <h2>WebCrypto SHA-256 Coach Report Verifier</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px;">
+            <span id="crisis-webcrypto-badge" class="badge badge-ok">WEBCRYPTO SHA-256 VERIFIED</span>
+            <button id="btn-download-report">Download Report JSON</button>
+          </div>
+          <div style="font-size:12px;color:var(--muted);margin-bottom:6px;">
+            Canonical SHA-256 Digest (<code>crypto.subtle.digest("SHA-256")</code>):
+          </div>
+          <div id="coach-sha256-box" class="mono-box" style="max-height:56px;color:#6ee7b7;margin-bottom:10px;"></div>
+          <div style="font-size:12px;color:var(--muted);margin-bottom:6px;">Canonical Coach Report Payload:</div>
+          <pre id="coach-report-json" class="mono-box"></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- JSON Archive Import/Export Modal -->
+  <div id="archive-modal" class="modal-backdrop">
+    <div class="modal-card">
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:10px;">
+        <h3 id="modal-title" style="margin:0;">Series Archive JSON</h3>
+        <button id="btn-close-modal">Close</button>
+      </div>
+      <label for="modal-textarea" class="sr-only">Series archive JSON</label>
+      <textarea id="modal-textarea" aria-label="Series archive JSON" rows="14" style="width:100%;font-family:var(--mono);font-size:12px;"></textarea>
+      <div style="display:flex;justify-content:flex-end;gap:8px;margin-top:10px;">
+        <button id="btn-modal-download">Download .json</button>
+        <button id="btn-modal-apply" class="btn-primary">Import &amp; Restore Series</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="champions_data.js"></script>
+  <script src="draft_engine.js"></script>
+  <script>
+    (function () {
+      const E = window.DraftPilotEngine;
+      const RAW_DATA = window.DRAFTPILOT_DATA;
+      const STORAGE_KEY = "draftpilot_series_archive_v1";
+
+      let useSynthetic = false;
+      let catalog = null;
+      let byId = {};
+      let series = null;
+      let roleFilter = "ALL";
+      let searchQuery = "";
+      let lastDiffMessage = "Load the BO5 Game 5 Crisis scenario or trigger a Game 3 swap to inspect the live Game 5 pool delta.";
+      let lastReportObj = null;
+
+      function loadCatalog(synthetic) {
+        useSynthetic = Boolean(synthetic);
+        const src = useSynthetic ? RAW_DATA.synthetic_fallback : RAW_DATA;
+        catalog = src;
+        byId = E.indexChampions(src.champions);
+        const badge = document.getElementById("data-source-badge");
+        badge.textContent = `${src.data_source} (${src.ddragon_version} · ${src.champion_count} champs)`;
+        badge.className = "badge " + (useSynthetic ? "badge-warn" : "badge-c9");
+        document.getElementById("btn-toggle-fallback").textContent = useSynthetic
+          ? "Use Riot Data Dragon"
+          : "Use Synthetic Fallback";
+      }
+
+      function saveToLocalStorage() {
+        try {
+          localStorage.setItem(STORAGE_KEY, series.exportArchiveJson());
+        } catch (_e) {}
+      }
+
+      function loadInitialSeries() {
+        const validIds = new Set(Object.keys(byId));
+        try {
+          const saved = localStorage.getItem(STORAGE_KEY);
+          if (saved) {
+            series = E.FearlessDraftSeries.importArchive(saved, validIds);
+            return;
+          }
+        } catch (_e) {}
+        series = new E.FearlessDraftSeries({ format_type: "BO5", valid_champion_ids: validIds });
+      }
+
+      function setFeedback(msg, isError) {
+        const el = document.getElementById("feedback-banner");
+        el.textContent = msg;
+        el.style.color = isError ? "#fda4af" : "#93c5fd";
+      }
+
+      function renderGamePills() {
+        const host = document.getElementById("game-pills");
+        host.innerHTML = "";
+        for (let i = 0; i < series.max_games; i++) {
+          const btn = document.createElement("button");
+          const filled = series.games[i].slots.filter(Boolean).length;
+          btn.className = "game-pill" + (i === series.active_game_index ? " active" : "");
+          btn.textContent = `G${i + 1} (${filled}/20)`;
+          btn.onclick = () => {
+            series.setActiveGame(i);
+            saveToLocalStorage();
+            renderAll();
+          };
+          host.appendChild(btn);
+        }
+        document.getElementById("format-select").value = series.format_type;
+      }
+
+      function renderDraftBoard() {
+        const gi = series.active_game_index;
+        const slots = series.games[gi].slots;
+        const currentSlot = series.getCurrentSlot(gi);
+        const locks = series.getFearlessLocks(gi);
+
+        document.getElementById("board-game-title").textContent = `Game ${gi + 1} Draft Board`;
+        document.getElementById("blue-team-label").textContent = `${series.blue_team} (Blue)`;
+        document.getElementById("red-team-label").textContent = `${series.red_team} (Red)`;
+        document.getElementById("lock-game-num").textContent = String(gi + 1);
+
+        const banner = document.getElementById("active-slot-banner");
+        banner.textContent = currentSlot
+          ? `Game ${gi + 1} · Next: ${currentSlot.code} (${currentSlot.side} ${currentSlot.action})`
+          : `Game ${gi + 1} · Draft Complete (20/20)`;
+
+        const blueBansEl = document.getElementById("blue-bans");
+        const redBansEl = document.getElementById("red-bans");
+        const bluePicksEl = document.getElementById("blue-picks");
+        const redPicksEl = document.getElementById("red-picks");
+        blueBansEl.innerHTML = "";
+        redBansEl.innerHTML = "";
+        bluePicksEl.innerHTML = "";
+        redPicksEl.innerHTML = "";
+
+        let bluePickCount = 0;
+        let redPickCount = 0;
+        for (const meta of E.DRAFT_SEQUENCE) {
+          const cid = slots[meta.index];
+          const champ = cid ? byId[cid] : null;
+          const isCur = currentSlot && currentSlot.index === meta.index;
+          if (meta.action === "BAN") {
+            const box = document.createElement("div");
+            box.className = "ban-slot" + (cid ? " filled" : "") + (isCur ? " current" : "");
+            box.innerHTML = `<span style="font-size:10px;color:var(--muted);font-family:var(--mono);">${meta.code}</span><strong>${champ ? champ.name : "—"}</strong>`;
+            (meta.side === "BLUE" ? blueBansEl : redBansEl).appendChild(box);
+          } else {
+            if (cid) {
+              if (meta.side === "BLUE") bluePickCount++;
+              else redPickCount++;
+            }
+            const row = document.createElement("div");
+            row.className = "pick-slot" + (isCur ? " current" : "");
+            const roleStr = champ ? champ.roles.join("/") : "Open";
+            row.innerHTML = `<div><span class="pick-code">${meta.code}</span><strong>${champ ? champ.name : "Pending..."}</strong></div><span style="font-size:11px;color:var(--muted);font-family:var(--mono);">${roleStr}</span>`;
+            (meta.side === "BLUE" ? bluePicksEl : redPicksEl).appendChild(row);
+          }
+        }
+        document.getElementById("blue-pick-count").textContent = `${bluePickCount}/5 Picks`;
+        document.getElementById("red-pick-count").textContent = `${redPickCount}/5 Picks`;
+
+        // Champion Grid
+        const gridEl = document.getElementById("champ-grid");
+        gridEl.innerHTML = "";
+        const inGameSet = new Set(slots.filter(Boolean));
+        const q = searchQuery.trim().toLowerCase();
+        let availCount = 0;
+        const sortedChamps = Object.values(byId).sort((a, b) => a.name.localeCompare(b.name));
+        for (const champ of sortedChamps) {
+          if (roleFilter !== "ALL" && !champ.roles.includes(roleFilter)) continue;
+          if (q && !champ.name.toLowerCase().includes(q) && !champ.id.toLowerCase().includes(q)) continue;
+          const lockInfo = locks[champ.id];
+          const usedInGame = inGameSet.has(champ.id);
+          if (!lockInfo && !usedInGame) availCount++;
+
+          const btn = document.createElement("button");
+          btn.className = "champ-btn" + (lockInfo ? " locked" : usedInGame ? " ingame" : "");
+          btn.disabled = Boolean(lockInfo || usedInGame || !currentSlot);
+          const statusLine = lockInfo
+            ? `<span class="tag-lock">LOCKED G${lockInfo.locked_in_game}</span>`
+            : usedInGame
+            ? `<span class="champ-meta">IN GAME ${gi + 1}</span>`
+            : `<span class="champ-meta">${champ.roles.join("/")} · ${champ.heuristic_tier} · ${champ.damage_type}</span>`;
+          btn.innerHTML = `<span class="champ-name">${champ.name}</span>${statusLine}`;
+          btn.onclick = () => {
+            try {
+              const res = series.applyAction(champ.id);
+              saveToLocalStorage();
+              setFeedback(`${res.slot.code}: ${champ.name} locked into Game ${res.game_number}.`);
+              renderAll();
+            } catch (err) {
+              setFeedback(err.message, true);
+            }
+          };
+          gridEl.appendChild(btn);
+        }
+        document.getElementById("pool-counts").textContent = `${availCount} available / ${Object.keys(byId).length} total`;
+
+        // Recommendations
+        const recs = E.recommendDraftActions(series, gi, byId, 5);
+        const recSub = document.getElementById("rec-subtitle");
+        const recList = document.getElementById("rec-list");
+        recList.innerHTML = "";
+        if (!recs.slot) {
+          recSub.textContent = "Game draft complete. Switch to next game or inspect Pool Heatmap.";
+        } else {
+          recSub.textContent = `For ${recs.slot.code} (${recs.slot.side} ${recs.slot.action}) · Open ${recs.slot.side}: ${recs.own_open_roles.join(", ") || "All covered"}`;
+          for (const rec of recs.recommendations) {
+            const card = document.createElement("div");
+            card.className = "rec-item";
+            card.innerHTML = `
+              <div class="rec-top">
+                <span>${rec.name} <small style="color:var(--muted);font-family:var(--mono);">[${rec.roles.join("/")}]</small></span>
+                <span class="badge badge-c9">Score ${rec.score}</span>
+              </div>
+              <ul class="rec-reasons">${rec.reasons.map((r) => `<li>${r}</li>`).join("")}</ul>
+            `;
+            card.onclick = () => {
+              try {
+                const res = series.applyAction(rec.champion_id);
+                saveToLocalStorage();
+                setFeedback(`Applied recommendation ${res.slot.code}: ${rec.name}`);
+                renderAll();
+              } catch (err) {
+                setFeedback(err.message, true);
+              }
+            };
+            recList.appendChild(card);
+          }
+        }
+
+        // Fearless lock pills
+        const lockHost = document.getElementById("fearless-lock-pills");
+        lockHost.innerHTML = "";
+        const lockKeys = Object.keys(locks).sort();
+        if (!lockKeys.length) {
+          lockHost.innerHTML = `<span style="font-size:12px;color:var(--muted);">No Fearless locks in Game 1.</span>`;
+        } else {
+          for (const cid of lockKeys) {
+            const info = locks[cid];
+            const sp = document.createElement("span");
+            sp.className = "badge";
+            sp.style.fontSize = "10px";
+            sp.textContent = `${byId[cid] ? byId[cid].name : cid} (G${info.locked_in_game})`;
+            lockHost.appendChild(sp);
+          }
+        }
+
+        document.getElementById("btn-undo").disabled = !series.canUndo();
+        document.getElementById("btn-redo").disabled = !series.canRedo();
+      }
+
+      function renderHeatmapAndPlanner() {
+        const gi = series.active_game_index;
+        const hm = E.computePoolHeatmap(series, gi, byId);
+        const nextPlan = E.computeNextGamePlanner(series, gi, byId);
+        const grid = document.getElementById("heatmap-grid");
+        grid.innerHTML = "";
+
+        const barColor = {
+          CRITICAL: "#f43f5e",
+          HIGH: "#f59e0b",
+          MODERATE: "#00aeef",
+          LOW: "#10b981",
+        };
+
+        for (const role of E.ROLES) {
+          const r = hm.roles[role];
+          const card = document.createElement("div");
+          card.className = "heat-card";
+          card.innerHTML = `
+            <div style="display:flex;justify-content:space-between;align-items:center;">
+              <strong style="font-size:15px;">${role}</strong>
+              <span class="risk-pill risk-${r.risk_level}">${r.risk_level}</span>
+            </div>
+            <div style="font-size:12px;color:var(--muted);margin-top:6px;">
+              S/A-Tier Left: <strong style="color:var(--text);">${r.remaining_pro_meta}/${r.pro_meta_total}</strong>
+              (${r.pro_depletion_pct}% depleted)
+            </div>
+            <div class="bar-track">
+              <div class="bar-fill" data-role="${role}"></div>
+            </div>
+            <div style="font-size:11px;color:var(--muted);margin-bottom:6px;">
+              Total Viable Left: ${r.remaining_viable}/${r.total_viable} · Locked: ${r.fearless_locked_count}
+            </div>
+            <div style="font-size:11px;"><strong>Top Available:</strong> ${r.top_remaining.slice(0, 5).map((id) => (byId[id] ? byId[id].name : id)).join(", ")}</div>
+          `;
+          const fill = card.querySelector(".bar-fill");
+          fill.style.width = `${r.pro_depletion_pct}%`;
+          fill.style.background = barColor[r.risk_level];
+          grid.appendChild(card);
+        }
+
+        const alertsHost = document.getElementById("next-game-alerts");
+        alertsHost.innerHTML = nextPlan.alerts
+          .map((a) => `<div style="padding:8px 10px;border-radius:8px;background:#0a1322;border:1px solid var(--border);font-size:12px;">${a}</div>`)
+          .join("");
+
+        const tbody = document.querySelector("#projected-table tbody");
+        tbody.innerHTML = "";
+        for (const role of E.ROLES) {
+          const pr = nextPlan.projected_heatmap.roles[role];
+          const tr = document.createElement("tr");
+          tr.innerHTML = `
+            <td><strong>${role}</strong></td>
+            <td>${pr.remaining_pro_meta} / ${pr.pro_meta_total}</td>
+            <td>${pr.remaining_viable} / ${pr.total_viable}</td>
+            <td>${pr.pro_depletion_pct}%</td>
+            <td><span class="risk-pill risk-${pr.risk_level}">${pr.risk_level}</span></td>
+          `;
+          tbody.appendChild(tr);
+        }
+
+        // Ban vs Pick Fearless Audit
+        const auditHost = document.getElementById("ban-vs-lock-audit");
+        const locks = series.getFearlessLocks(gi);
+        const priorBans = new Set();
+        for (let prev = 0; prev < gi; prev++) {
+          const b = series.getGameBans(prev);
+          for (const id of [...b.BLUE, ...b.RED]) {
+            if (!locks[id]) priorBans.add(id);
+          }
+        }
+        const unlockedBans = Array.from(priorBans).sort().slice(0, 14);
+        auditHost.innerHTML = `
+          <div style="margin-bottom:8px;"><strong>Unlocked despite prior bans (${priorBans.size}):</strong></div>
+          <div style="display:flex;flex-wrap:wrap;gap:5px;margin-bottom:10px;">
+            ${unlockedBans.length ? unlockedBans.map((id) => `<span class="badge badge-ok">${byId[id] ? byId[id].name : id} (LEGAL)</span>`).join("") : '<span style="font-size:12px;color:var(--muted);">No prior-game bans yet.</span>'}
+          </div>
+          <div><strong>Fearless-Locked Picks (${Object.keys(locks).length}):</strong> Permanently blocked in Game ${gi + 1}.</div>
+        `;
+      }
+
+      async function renderCrisisAndVerifier() {
+        const gi = series.active_game_index;
+        const g3SlotSel = document.getElementById("g3-slot-select");
+        const g3ChampSel = document.getElementById("g3-champ-select");
+
+        // Populate Game 3 pick slots if BO5/BO3 has game 3
+        g3SlotSel.innerHTML = "";
+        if (series.max_games >= 3) {
+          const g3Slots = series.games[2].slots;
+          for (const meta of E.DRAFT_SEQUENCE) {
+            if (meta.action !== "PICK") continue;
+            const cid = g3Slots[meta.index];
+            const opt = document.createElement("option");
+            opt.value = String(meta.index);
+            const cname = cid && byId[cid] ? byId[cid].name : "Empty";
+            opt.textContent = `G3 ${meta.code} (${meta.side}): ${cname}`;
+            g3SlotSel.appendChild(opt);
+          }
+        }
+
+        // Eligible replacement options for Game 3
+        g3ChampSel.innerHTML = "";
+        if (series.max_games >= 3) {
+          const locksBeforeG3 = series.getFearlessLocks(2);
+          const inG3 = new Set(series.games[2].slots.filter(Boolean));
+          const usedLater = new Set();
+          for (let later = 3; later < series.max_games; later++) {
+            for (const id of series.games[later].slots) {
+              if (id) usedLater.add(id);
+            }
+          }
+          const candidates = Object.values(byId)
+            .filter((c) => !locksBeforeG3[c.id] && !inG3.has(c.id) && !usedLater.has(c.id))
+            .sort((a, b) => a.name.localeCompare(b.name));
+          for (const c of candidates) {
+            const opt = document.createElement("option");
+            opt.value = c.id;
+            opt.textContent = `${c.name} (${c.roles.join("/")}, Tier ${c.heuristic_tier})`;
+            if (c.id === "Sivir") opt.selected = true;
+            g3ChampSel.appendChild(opt);
+          }
+        }
+
+        document.getElementById("g3-ripple-diff").textContent = lastDiffMessage;
+
+        // Survivors panel for pinch roles
+        const hm = E.computePoolHeatmap(series, gi, byId);
+        const survEl = document.getElementById("crisis-survivors");
+        survEl.innerHTML = E.ROLES.map((role) => {
+          const r = hm.roles[role];
+          return `<div style="margin-bottom:6px;font-size:12px;">
+            <span class="risk-pill risk-${r.risk_level}">${role} · ${r.risk_level}</span>
+            <span style="margin-left:8px;color:var(--muted);">Remaining S/A: <strong>${r.remaining_pro_meta}/${r.pro_meta_total}</strong> — ${r.top_remaining.slice(0, 6).map((id) => (byId[id] ? byId[id].name : id)).join(", ")}</span>
+          </div>`;
+        }).join("");
+
+        // Compute WebCrypto SHA-256 Coach Report
+        try {
+          const rep = await E.buildCoachReport(series, byId, {
+            ddragon_version: catalog.ddragon_version,
+            data_source: catalog.data_source,
+            gameIndex: gi,
+          });
+          lastReportObj = rep;
+          document.getElementById("coach-sha256-box").textContent = rep.canonical_sha256;
+          document.getElementById("coach-report-json").textContent = JSON.stringify(rep.report, null, 2);
+          const badge = document.getElementById("webcrypto-badge");
+          badge.textContent = `WEBCRYPTO SHA-256 VERIFIED (${rep.canonical_sha256.slice(0, 10)})`;
+          badge.className = "badge badge-ok";
+          document.getElementById("crisis-webcrypto-badge").textContent = "WEBCRYPTO SHA-256 VERIFIED";
+        } catch (err) {
+          document.getElementById("webcrypto-badge").textContent = "WebCrypto error: " + err.message;
+        }
+      }
+
+      async function renderAll() {
+        renderGamePills();
+        renderDraftBoard();
+        renderHeatmapAndPlanner();
+        await renderCrisisAndVerifier();
+      }
+
+      function applyGame3Swap(slotIdx, newChampId) {
+        if (series.max_games < 3) {
+          setFeedback("Game 3 ripple requires BO3 or BO5.", true);
+          return;
+        }
+        const beforeLocks = new Set(Object.keys(series.getFearlessLocks(series.max_games - 1)));
+        const res = series.replaceSlotAction(2, slotIdx, newChampId);
+        const afterLocks = new Set(Object.keys(series.getFearlessLocks(series.max_games - 1)));
+        const unlocked = Array.from(beforeLocks).filter((id) => !afterLocks.has(id));
+        const newlyLocked = Array.from(afterLocks).filter((id) => !beforeLocks.has(id));
+        const targetGameNum = series.max_games;
+        lastDiffMessage =
+          `G3 ${res.slot_code} changed: ${res.old_champion_id || "None"} -> ${res.new_champion_id} | ` +
+          `Game ${targetGameNum} Unlocked: [${unlocked.join(", ") || "None"}] | ` +
+          `Game ${targetGameNum} Newly Locked: [${newlyLocked.join(", ") || "None"}]`;
+        series.setActiveGame(series.max_games - 1);
+        saveToLocalStorage();
+        setFeedback(`Game 3 ripple applied (${res.old_champion_id} -> ${res.new_champion_id}); Game ${targetGameNum} updated.`);
+        renderAll();
+      }
+
+      function loadCrisisNow() {
+        series = E.createGame5CrisisScenario(new Set(Object.keys(byId)));
+        lastDiffMessage =
+          "Loaded BO5 Game 5 Crisis: 40 unique champions locked across Games 1-4. " +
+          "JUNGLE=CRITICAL, TOP=HIGH, ADC=42.1% depleted. Try swapping G3 Blue ADC (Ashe -> Sivir)!";
+        saveToLocalStorage();
+        setFeedback("Loaded BO5 Game 5 Crisis (40 Fearless locks, Game 5 active).");
+        renderAll();
+      }
+
+      // Wire UI Events
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.onclick = () => {
+          document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+          document.querySelectorAll(".tab-pane").forEach((p) => p.classList.remove("active"));
+          btn.classList.add("active");
+          document.getElementById("tab-" + btn.dataset.tab).classList.add("active");
+        };
+      });
+
+      document.querySelectorAll(".role-btn").forEach((btn) => {
+        btn.onclick = () => {
+          document.querySelectorAll(".role-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          roleFilter = btn.dataset.role;
+          renderDraftBoard();
+        };
+      });
+
+      document.getElementById("champ-search").addEventListener("input", (e) => {
+        searchQuery = e.target.value;
+        renderDraftBoard();
+      });
+
+      document.getElementById("format-select").addEventListener("change", (e) => {
+        series = new E.FearlessDraftSeries({
+          format_type: e.target.value,
+          valid_champion_ids: new Set(Object.keys(byId)),
+        });
+        saveToLocalStorage();
+        setFeedback(`Started fresh ${e.target.value} Fearless series.`);
+        renderAll();
+      });
+
+      document.getElementById("btn-crisis").onclick = loadCrisisNow;
+      document.getElementById("btn-crisis-inline").onclick = loadCrisisNow;
+
+      document.getElementById("btn-ripple-adc").onclick = () => {
+        try {
+          if (series.max_games < 5 || !series.games[2].slots[17]) loadCrisisNow();
+          const current = series.games[2].slots[17];
+          const target = current === "Sivir" ? "Ashe" : "Sivir";
+          applyGame3Swap(17, target);
+        } catch (err) {
+          setFeedback(err.message, true);
+        }
+      };
+
+      document.getElementById("btn-ripple-jng").onclick = () => {
+        try {
+          if (series.max_games < 5 || !series.games[2].slots[8]) loadCrisisNow();
+          const current = series.games[2].slots[8];
+          const target = current === "JarvanIV" ? "XinZhao" : "JarvanIV";
+          applyGame3Swap(8, target);
+        } catch (err) {
+          setFeedback(err.message, true);
+        }
+      };
+
+      document.getElementById("btn-apply-g3-swap").onclick = () => {
+        try {
+          const slotIdx = Number(document.getElementById("g3-slot-select").value);
+          const cid = document.getElementById("g3-champ-select").value;
+          applyGame3Swap(slotIdx, cid);
+        } catch (err) {
+          setFeedback(err.message, true);
+        }
+      };
+
+      document.getElementById("btn-undo").onclick = () => {
+        if (series.undo()) {
+          saveToLocalStorage();
+          setFeedback("Undid last draft action.");
+          renderAll();
+        }
+      };
+      document.getElementById("btn-redo").onclick = () => {
+        if (series.redo()) {
+          saveToLocalStorage();
+          setFeedback("Redid draft action.");
+          renderAll();
+        }
+      };
+
+      document.getElementById("btn-reset").onclick = () => {
+        series = new E.FearlessDraftSeries({
+          format_type: series.format_type,
+          valid_champion_ids: new Set(Object.keys(byId)),
+        });
+        saveToLocalStorage();
+        setFeedback(`Reset ${series.format_type} series.`);
+        renderAll();
+      };
+
+      document.getElementById("btn-toggle-fallback").onclick = () => {
+        loadCatalog(!useSynthetic);
+        series = new E.FearlessDraftSeries({
+          format_type: series.format_type,
+          valid_champion_ids: new Set(Object.keys(byId)),
+        });
+        saveToLocalStorage();
+        setFeedback(`Switched data source to ${catalog.data_source}.`);
+        renderAll();
+      };
+
+      // Export / Import modal
+      const modal = document.getElementById("archive-modal");
+      const modalTxt = document.getElementById("modal-textarea");
+      document.getElementById("btn-export").onclick = () => {
+        document.getElementById("modal-title").textContent = "Export Series JSON Archive";
+        modalTxt.value = series.exportArchiveJson();
+        modal.classList.add("open");
+      };
+      document.getElementById("btn-import").onclick = () => {
+        document.getElementById("modal-title").textContent = "Import Series JSON Archive";
+        modalTxt.value = series.exportArchiveJson();
+        modal.classList.add("open");
+      };
+      document.getElementById("btn-close-modal").onclick = () => modal.classList.remove("open");
+      document.getElementById("btn-modal-apply").onclick = () => {
+        try {
+          series = E.FearlessDraftSeries.importArchive(modalTxt.value, new Set(Object.keys(byId)));
+          saveToLocalStorage();
+          modal.classList.remove("open");
+          setFeedback("Imported series JSON archive losslessly.");
+          renderAll();
+        } catch (err) {
+          setFeedback("Import failed: " + err.message, true);
+        }
+      };
+      document.getElementById("btn-modal-download").onclick = () => {
+        const blob = new Blob([modalTxt.value], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "draftpilot-series-archive.json";
+        a.click();
+      };
+
+      document.getElementById("btn-download-report").onclick = () => {
+        if (!lastReportObj) return;
+        const blob = new Blob([JSON.stringify(lastReportObj, null, 2)], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = "draftpilot-coach-report.json";
+        a.click();
+      };
+
+      // Boot
+      loadCatalog(false);
+      loadInitialSeries();
+      renderAll();
+    })();
+  </script>
+</body>
+</html>

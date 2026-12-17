@@ -1,0 +1,24 @@
+{
+  "fetched_at_utc": "2026-12-17T13:43:58Z",
+  "cost_usd": 0.0,
+  "latest_version": "16.24.1",
+  "champion_count": 173,
+  "sources": [
+    {
+      "name": "Riot Data Dragon Versions",
+      "url": "https://ddragon.leagueoflegends.com/api/versions.json",
+      "http_status": 200,
+      "sha256": "fe8d5a851924f3f2f23a4d06917a646a9b8ad4d949fbc3d8b5c60837691d87dc",
+      "bytes": 5259
+    },
+    {
+      "name": "Riot Data Dragon Champions",
+      "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/champion.json",
+      "http_status": 200,
+      "sha256": "c47e02b044da40345fe32c66333c1784fc0c6a7ac95e114a70ef732f3ee9f540",
+      "bytes": 159011,
+      "version": "16.24.1",
+      "champion_count": 173
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>549</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="HtmlFormInputWithoutLabel" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing associated label</problem_class>
+  <description>Missing associated label</description>
+  <highlighted_element>input</highlighted_element>
+  <language>XML</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>650</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="HtmlFormInputWithoutLabel" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing associated label</problem_class>
+  <description>Missing associated label</description>
+  <highlighted_element>textarea</highlighted_element>
+  <language>XML</language>
+  <offset>7</offset>
+  <length>8</length>
+</problem>
+</problems>

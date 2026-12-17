@@ -1,0 +1,159 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>5</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module #loc</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>5</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module #loc</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>36</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>6</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module #loc</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>4</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module #loc</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>4</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module #loc</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>36</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>5</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable or type module #loc</description>
+  <highlighted_element>module</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>125</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable official_sources #loc</description>
+  <highlighted_element>official_sources</highlighted_element>
+  <language>JavaScript</language>
+  <offset>34</offset>
+  <length>16</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>127</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable fetched_at_utc #loc</description>
+  <highlighted_element>fetched_at_utc</highlighted_element>
+  <language>JavaScript</language>
+  <offset>110</offset>
+  <length>14</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>127</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable cost_usd #loc</description>
+  <highlighted_element>cost_usd</highlighted_element>
+  <language>JavaScript</language>
+  <offset>155</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>131</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable sources #loc</description>
+  <highlighted_element>sources</highlighted_element>
+  <language>JavaScript</language>
+  <offset>33</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>136</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable http_status #loc</description>
+  <highlighted_element>http_status</highlighted_element>
+  <language>JavaScript</language>
+  <offset>49</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>138</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable sha256 #loc</description>
+  <highlighted_element>sha256</highlighted_element>
+  <language>JavaScript</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>143</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable game5_crisis_baseline #loc</description>
+  <highlighted_element>game5_crisis_baseline</highlighted_element>
+  <language>JavaScript</language>
+  <offset>34</offset>
+  <length>21</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>154</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="JSUnresolvedReference" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Unresolved reference</problem_class>
+  <description>Unresolved variable jetbrains_inspection #loc</description>
+  <highlighted_element>jetbrains_inspection</highlighted_element>
+  <language>JavaScript</language>
+  <offset>19</offset>
+  <length>20</length>
+</problem>
+</problems>

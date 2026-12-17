@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>110</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="HtmlUnknownTarget" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unresolved file in a link</problem_class>
+  <description>Cannot resolve file 'jetbrains-workflow.md'</description>
+  <highlighted_element>jetbrains-workflow.md</highlighted_element>
+  <language>HTML</language>
+  <offset>186</offset>
+  <length>21</length>
+</problem>
+</problems>

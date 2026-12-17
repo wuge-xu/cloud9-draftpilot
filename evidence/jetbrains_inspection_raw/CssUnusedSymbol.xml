@@ -1,0 +1,302 @@
+<problems>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>99</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector badge-warn is never used</description>
+  <highlighted_element>.badge-warn</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>213</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector game-pill is never used</description>
+  <highlighted_element>.game-pill</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>219</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector game-pill is never used</description>
+  <highlighted_element>.game-pill</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>241</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector ban-slot is never used</description>
+  <highlighted_element>.ban-slot</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>253</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector ban-slot is never used</description>
+  <highlighted_element>.ban-slot</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>253</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector filled is never used</description>
+  <highlighted_element>.filled</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>258</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector ban-slot is never used</description>
+  <highlighted_element>.ban-slot</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>258</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector current is never used</description>
+  <highlighted_element>.current</highlighted_element>
+  <language>CSS</language>
+  <offset>13</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>267</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector pick-slot is never used</description>
+  <highlighted_element>.pick-slot</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>276</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector pick-slot is never used</description>
+  <highlighted_element>.pick-slot</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>276</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector current is never used</description>
+  <highlighted_element>.current</highlighted_element>
+  <language>CSS</language>
+  <offset>14</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>309</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector champ-btn is never used</description>
+  <highlighted_element>.champ-btn</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>319</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector champ-btn is never used</description>
+  <highlighted_element>.champ-btn</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>323</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector champ-btn is never used</description>
+  <highlighted_element>.champ-btn</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>323</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector locked is never used</description>
+  <highlighted_element>.locked</highlighted_element>
+  <language>CSS</language>
+  <offset>14</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>328</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector champ-btn is never used</description>
+  <highlighted_element>.champ-btn</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>328</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector ingame is never used</description>
+  <highlighted_element>.ingame</highlighted_element>
+  <language>CSS</language>
+  <offset>14</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>351</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector rec-item is never used</description>
+  <highlighted_element>.rec-item</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>359</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector rec-item is never used</description>
+  <highlighted_element>.rec-item</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>385</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector heat-card is never used</description>
+  <highlighted_element>.heat-card</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>398</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector risk-CRITICAL is never used</description>
+  <highlighted_element>.risk-CRITICAL</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>14</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>399</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector risk-HIGH is never used</description>
+  <highlighted_element>.risk-HIGH</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>400</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector risk-MODERATE is never used</description>
+  <highlighted_element>.risk-MODERATE</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>14</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>401</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector risk-LOW is never used</description>
+  <highlighted_element>.risk-LOW</highlighted_element>
+  <language>CSS</language>
+  <offset>4</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>452</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssUnusedSymbol" severity="WARNING" attribute_key="NOT_USED_ELEMENT_ATTRIBUTES">Unused selector</problem_class>
+  <hints />
+  <description>Selector open is never used</description>
+  <highlighted_element>.open</highlighted_element>
+  <language>CSS</language>
+  <offset>19</offset>
+  <length>5</length>
+</problem></problems>

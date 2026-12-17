@@ -1,0 +1,3637 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>328</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'ingame'</description>
+  <highlighted_element>ingame</highlighted_element>
+  <language>CSS</language>
+  <offset>15</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>476</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'DRAFTPILOT'</description>
+  <highlighted_element>DRAFTPILOT</highlighted_element>
+  <language>XML</language>
+  <offset>30</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>484</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'webcrypto'</description>
+  <highlighted_element>webcrypto</highlighted_element>
+  <language>XML</language>
+  <offset>16</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>549</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'K'Sante'</description>
+  <highlighted_element>K'Sante</highlighted_element>
+  <language>XML</language>
+  <offset>90</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>607</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>XML</language>
+  <offset>100</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>608</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jarvan'</description>
+  <highlighted_element>Jarvan</highlighted_element>
+  <language>XML</language>
+  <offset>83</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>629</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'WEBCRYPTO'</description>
+  <highlighted_element>WEBCRYPTO</highlighted_element>
+  <language>XML</language>
+  <offset>69</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>796</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'ingame'</description>
+  <highlighted_element>ingame</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>79</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>988</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>26</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>997</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'surv'</description>
+  <highlighted_element>surv</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>14</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>1009</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'ddragon'</description>
+  <highlighted_element>ddragon</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>12</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>1016</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'webcrypto'</description>
+  <highlighted_element>webcrypto</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>49</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>1017</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'WEBCRYPTO'</description>
+  <highlighted_element>WEBCRYPTO</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>31</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>1019</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'webcrypto'</description>
+  <highlighted_element>webcrypto</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>42</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>1019</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'WEBCRYPTO'</description>
+  <highlighted_element>WEBCRYPTO</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>75</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>1021</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'webcrypto'</description>
+  <highlighted_element>webcrypto</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>1057</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>92</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>1104</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>38</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>1104</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>57</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>1115</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jarvan'</description>
+  <highlighted_element>Jarvan</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>38</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>1115</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jarvan'</description>
+  <highlighted_element>Jarvan</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>63</offset>
+  <length>6</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>379</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>17</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>379</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>38</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>380</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aatrox'</description>
+  <highlighted_element>Aatrox</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>19</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>380</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sejuani'</description>
+  <highlighted_element>Sejuani</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>29</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>380</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Orianna'</description>
+  <highlighted_element>Orianna</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>54</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>381</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jarvan'</description>
+  <highlighted_element>Jarvan</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>381</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>21</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>382</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rell'</description>
+  <highlighted_element>Rell</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>38</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>385</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hwei'</description>
+  <highlighted_element>Hwei</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>27</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>385</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jhin'</description>
+  <highlighted_element>Jhin</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>386</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Renekton'</description>
+  <highlighted_element>Renekton</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>386</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Maokai'</description>
+  <highlighted_element>Maokai</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>39</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>386</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ahri'</description>
+  <highlighted_element>Ahri</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>49</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>387</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>387</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>388</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ezreal'</description>
+  <highlighted_element>Ezreal</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>18</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>388</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Alistar'</description>
+  <highlighted_element>Alistar</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>391</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>391</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>41</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>392</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Viego'</description>
+  <highlighted_element>Viego</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>392</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yone'</description>
+  <highlighted_element>Yone</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>55</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>393</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hwei'</description>
+  <highlighted_element>Hwei</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>19</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>393</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jhin'</description>
+  <highlighted_element>Jhin</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>27</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>394</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Braum'</description>
+  <highlighted_element>Braum</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>397</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>17</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>397</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jhin'</description>
+  <highlighted_element>Jhin</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>38</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>398</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ornn'</description>
+  <highlighted_element>Ornn</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>398</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ambessa'</description>
+  <highlighted_element>Ambessa</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>17</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>398</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Skarner'</description>
+  <highlighted_element>Skarner</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>40</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>398</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Syndra'</description>
+  <highlighted_element>Syndra</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>61</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>399</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>19</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>400</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Xayah'</description>
+  <highlighted_element>Xayah</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>412</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>14</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>412</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jhin'</description>
+  <highlighted_element>Jhin</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>21</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>412</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jarvan'</description>
+  <highlighted_element>Jarvan</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>47</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>413</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>77</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>619</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'teamfight'</description>
+  <highlighted_element>teamfight</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>46</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>688</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'ddragon'</description>
+  <highlighted_element>ddragon</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>6</offset>
+  <length>7</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'ddragon'</description>
+  <highlighted_element>ddragon</highlighted_element>
+  <language>JavaScript</language>
+  <offset>11</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aatrox'</description>
+  <highlighted_element>Aatrox</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>202</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aatrox'</description>
+  <highlighted_element>Aatrox</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>230</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ahri'</description>
+  <highlighted_element>Ahri</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>384</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ahri'</description>
+  <highlighted_element>Ahri</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>410</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Akshan'</description>
+  <highlighted_element>Akshan</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>764</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Akshan'</description>
+  <highlighted_element>Akshan</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>792</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Alistar'</description>
+  <highlighted_element>Alistar</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>972</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Alistar'</description>
+  <highlighted_element>Alistar</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>1000</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ambessa'</description>
+  <highlighted_element>Ambessa</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>1185</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ambessa'</description>
+  <highlighted_element>Ambessa</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>1214</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Amumu'</description>
+  <highlighted_element>Amumu</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>1402</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Amumu'</description>
+  <highlighted_element>Amumu</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>1428</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Anivia'</description>
+  <highlighted_element>Anivia</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>1625</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Anivia'</description>
+  <highlighted_element>Anivia</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>1652</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aphelios'</description>
+  <highlighted_element>Aphelios</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2002</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aphelios'</description>
+  <highlighted_element>Aphelios</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2032</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aurelion'</description>
+  <highlighted_element>Aurelion</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2383</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aurelion'</description>
+  <highlighted_element>Aurelion</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>2416</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Belveth'</description>
+  <highlighted_element>Belveth</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>3163</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Blitzcrank'</description>
+  <highlighted_element>Blitzcrank</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>3354</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Blitzcrank'</description>
+  <highlighted_element>Blitzcrank</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>3385</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Braum'</description>
+  <highlighted_element>Braum</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>3772</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Braum'</description>
+  <highlighted_element>Braum</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>3799</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Chogath'</description>
+  <highlighted_element>Chogath</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>4787</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Gath'</description>
+  <highlighted_element>Gath</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>4819</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>4998</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>5024</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Mundo'</description>
+  <highlighted_element>Mundo</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>5614</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Mundo'</description>
+  <highlighted_element>Mundo</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>5644</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ezreal'</description>
+  <highlighted_element>Ezreal</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>6628</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ezreal'</description>
+  <highlighted_element>Ezreal</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>6655</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Galio'</description>
+  <highlighted_element>Galio</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>7440</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Galio'</description>
+  <highlighted_element>Galio</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>7465</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Garen'</description>
+  <highlighted_element>Garen</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>7847</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Garen'</description>
+  <highlighted_element>Garen</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>7873</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Gragas'</description>
+  <highlighted_element>Gragas</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>8229</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Gragas'</description>
+  <highlighted_element>Gragas</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>8256</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hecarim'</description>
+  <highlighted_element>Hecarim</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>8834</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hecarim'</description>
+  <highlighted_element>Hecarim</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>8863</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Heimerdinger'</description>
+  <highlighted_element>Heimerdinger</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9041</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Heimerdinger'</description>
+  <highlighted_element>Heimerdinger</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9074</offset>
+  <length>12</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hwei'</description>
+  <highlighted_element>Hwei</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9262</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hwei'</description>
+  <highlighted_element>Hwei</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9288</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Illaoi'</description>
+  <highlighted_element>Illaoi</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9462</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Illaoi'</description>
+  <highlighted_element>Illaoi</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9490</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Irelia'</description>
+  <highlighted_element>Irelia</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9652</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Irelia'</description>
+  <highlighted_element>Irelia</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9679</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ivern'</description>
+  <highlighted_element>Ivern</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9863</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ivern'</description>
+  <highlighted_element>Ivern</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>9890</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jarvan'</description>
+  <highlighted_element>Jarvan</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>10255</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jarvan'</description>
+  <highlighted_element>Jarvan</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>10284</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jhin'</description>
+  <highlighted_element>Jhin</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>10867</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jhin'</description>
+  <highlighted_element>Jhin</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>10893</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kai''</description>
+  <highlighted_element>Kai'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>11459</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Karthus'</description>
+  <highlighted_element>Karthus</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>12015</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Karthus'</description>
+  <highlighted_element>Karthus</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>12043</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kassadin'</description>
+  <highlighted_element>Kassadin</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>12200</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kassadin'</description>
+  <highlighted_element>Kassadin</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>12229</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kayn'</description>
+  <highlighted_element>Kayn</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>12794</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kayn'</description>
+  <highlighted_element>Kayn</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>12820</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kennen'</description>
+  <highlighted_element>Kennen</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>12996</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kennen'</description>
+  <highlighted_element>Kennen</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>13023</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Khazix'</description>
+  <highlighted_element>Khazix</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>13173</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kha''</description>
+  <highlighted_element>Kha'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>13201</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kled'</description>
+  <highlighted_element>Kled</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>13545</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kled'</description>
+  <highlighted_element>Kled</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>13571</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kog''</description>
+  <highlighted_element>Kog'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>13750</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Lissandra'</description>
+  <highlighted_element>Lissandra</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>14734</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Lissandra'</description>
+  <highlighted_element>Lissandra</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>14765</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Malphite'</description>
+  <highlighted_element>Malphite</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>15747</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Malphite'</description>
+  <highlighted_element>Malphite</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>15776</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Malzahar'</description>
+  <highlighted_element>Malzahar</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>15972</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Malzahar'</description>
+  <highlighted_element>Malzahar</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>16001</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Maokai'</description>
+  <highlighted_element>Maokai</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>16153</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Maokai'</description>
+  <highlighted_element>Maokai</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>16180</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Milio'</description>
+  <highlighted_element>Milio</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>16792</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Milio'</description>
+  <highlighted_element>Milio</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>16819</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Wukong'</description>
+  <highlighted_element>Wukong</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>17229</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Mordekaiser'</description>
+  <highlighted_element>Mordekaiser</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>17418</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Mordekaiser'</description>
+  <highlighted_element>Mordekaiser</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>17450</offset>
+  <length>11</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Naafiri'</description>
+  <highlighted_element>Naafiri</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>17838</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Naafiri'</description>
+  <highlighted_element>Naafiri</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>17867</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Neeko'</description>
+  <highlighted_element>Neeko</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>18672</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Neeko'</description>
+  <highlighted_element>Neeko</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>18699</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>18887</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>18915</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nilah'</description>
+  <highlighted_element>Nilah</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>19090</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nilah'</description>
+  <highlighted_element>Nilah</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>19117</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Willump'</description>
+  <highlighted_element>Willump</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>19538</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Orianna'</description>
+  <highlighted_element>Orianna</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>19913</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Orianna'</description>
+  <highlighted_element>Orianna</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>19941</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ornn'</description>
+  <highlighted_element>Ornn</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20102</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ornn'</description>
+  <highlighted_element>Ornn</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20128</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Pyke'</description>
+  <highlighted_element>Pyke</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20744</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Pyke'</description>
+  <highlighted_element>Pyke</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20770</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Qiyana'</description>
+  <highlighted_element>Qiyana</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20937</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Qiyana'</description>
+  <highlighted_element>Qiyana</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>20965</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rammus'</description>
+  <highlighted_element>Rammus</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>21514</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rammus'</description>
+  <highlighted_element>Rammus</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>21541</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rek''</description>
+  <highlighted_element>Rek'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>21729</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rell'</description>
+  <highlighted_element>Rell</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>21910</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rell'</description>
+  <highlighted_element>Rell</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>21936</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Glasc'</description>
+  <highlighted_element>Glasc</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>22168</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Renekton'</description>
+  <highlighted_element>Renekton</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>22342</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Renekton'</description>
+  <highlighted_element>Renekton</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>22371</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rengar'</description>
+  <highlighted_element>Rengar</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>22535</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rengar'</description>
+  <highlighted_element>Rengar</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>22563</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ryze'</description>
+  <highlighted_element>Ryze</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>23163</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ryze'</description>
+  <highlighted_element>Ryze</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>23188</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sejuani'</description>
+  <highlighted_element>Sejuani</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>23532</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sejuani'</description>
+  <highlighted_element>Sejuani</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>23561</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Shaco'</description>
+  <highlighted_element>Shaco</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>24353</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Shaco'</description>
+  <highlighted_element>Shaco</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>24379</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Shyvana'</description>
+  <highlighted_element>Shyvana</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>24751</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Shyvana'</description>
+  <highlighted_element>Shyvana</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>24780</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>25345</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>25371</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Skarner'</description>
+  <highlighted_element>Skarner</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>25520</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Skarner'</description>
+  <highlighted_element>Skarner</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>25548</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Soraka'</description>
+  <highlighted_element>Soraka</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>26138</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Soraka'</description>
+  <highlighted_element>Soraka</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>26165</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Syndra'</description>
+  <highlighted_element>Syndra</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>26751</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Syndra'</description>
+  <highlighted_element>Syndra</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>26779</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Tahm'</description>
+  <highlighted_element>Tahm</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>26929</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Tahm'</description>
+  <highlighted_element>Tahm</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>26960</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Taric'</description>
+  <highlighted_element>Taric</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>27550</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Taric'</description>
+  <highlighted_element>Taric</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>27576</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Teemo'</description>
+  <highlighted_element>Teemo</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>27757</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Teemo'</description>
+  <highlighted_element>Teemo</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>27783</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Tryndamere'</description>
+  <highlighted_element>Tryndamere</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28579</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Tryndamere'</description>
+  <highlighted_element>Tryndamere</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>28610</offset>
+  <length>10</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Udyr'</description>
+  <highlighted_element>Udyr</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>29197</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Udyr'</description>
+  <highlighted_element>Udyr</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>29222</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Urgot'</description>
+  <highlighted_element>Urgot</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>29404</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Urgot'</description>
+  <highlighted_element>Urgot</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>29429</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Vayne'</description>
+  <highlighted_element>Vayne</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>29787</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Vayne'</description>
+  <highlighted_element>Vayne</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>29813</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Veigar'</description>
+  <highlighted_element>Veigar</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>29992</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Veigar'</description>
+  <highlighted_element>Veigar</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>30019</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Velkoz'</description>
+  <highlighted_element>Velkoz</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>30169</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Vel''</description>
+  <highlighted_element>Vel'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>30197</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Viego'</description>
+  <highlighted_element>Viego</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>30757</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Viego'</description>
+  <highlighted_element>Viego</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>30784</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Volibear'</description>
+  <highlighted_element>Volibear</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>31352</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Volibear'</description>
+  <highlighted_element>Volibear</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>31382</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Xayah'</description>
+  <highlighted_element>Xayah</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>31777</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Xayah'</description>
+  <highlighted_element>Xayah</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>31804</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Xerath'</description>
+  <highlighted_element>Xerath</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>31953</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Xerath'</description>
+  <highlighted_element>Xerath</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>31981</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yone'</description>
+  <highlighted_element>Yone</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>32577</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yone'</description>
+  <highlighted_element>Yone</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>32603</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yunara'</description>
+  <highlighted_element>Yunara</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>32974</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yunara'</description>
+  <highlighted_element>Yunara</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33002</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yuumi'</description>
+  <highlighted_element>Yuumi</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33152</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yuumi'</description>
+  <highlighted_element>Yuumi</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33179</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Zaahen'</description>
+  <highlighted_element>Zaahen</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33353</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Zaahen'</description>
+  <highlighted_element>Zaahen</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33381</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Zeri'</description>
+  <highlighted_element>Zeri</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33949</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Zeri'</description>
+  <highlighted_element>Zeri</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33975</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ziggs'</description>
+  <highlighted_element>Ziggs</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34127</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ziggs'</description>
+  <highlighted_element>Ziggs</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34154</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Zilean'</description>
+  <highlighted_element>Zilean</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34315</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Zilean'</description>
+  <highlighted_element>Zilean</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34342</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Zyra'</description>
+  <highlighted_element>Zyra</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34701</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Zyra'</description>
+  <highlighted_element>Zyra</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>34727</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'ddragon'</description>
+  <highlighted_element>ddragon</highlighted_element>
+  <language>JavaScript</language>
+  <offset>34987</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aatrox'</description>
+  <highlighted_element>Aatrox</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35068</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aatrox'</description>
+  <highlighted_element>Aatrox</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35096</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ahri'</description>
+  <highlighted_element>Ahri</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35250</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ahri'</description>
+  <highlighted_element>Ahri</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35276</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Alistar'</description>
+  <highlighted_element>Alistar</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35442</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Alistar'</description>
+  <highlighted_element>Alistar</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35470</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ambessa'</description>
+  <highlighted_element>Ambessa</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35655</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ambessa'</description>
+  <highlighted_element>Ambessa</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>35684</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Braum'</description>
+  <highlighted_element>Braum</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>36470</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Braum'</description>
+  <highlighted_element>Braum</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>36497</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37084</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37110</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ezreal'</description>
+  <highlighted_element>Ezreal</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37292</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ezreal'</description>
+  <highlighted_element>Ezreal</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37319</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hwei'</description>
+  <highlighted_element>Hwei</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37878</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hwei'</description>
+  <highlighted_element>Hwei</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37904</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jarvan'</description>
+  <highlighted_element>Jarvan</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>38078</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jarvan'</description>
+  <highlighted_element>Jarvan</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>38107</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jhin'</description>
+  <highlighted_element>Jhin</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>38481</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jhin'</description>
+  <highlighted_element>Jhin</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>38507</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Kai''</description>
+  <highlighted_element>Kai'</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>39073</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Maokai'</description>
+  <highlighted_element>Maokai</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>40451</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Maokai'</description>
+  <highlighted_element>Maokai</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>40478</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>41112</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>41140</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Orianna'</description>
+  <highlighted_element>Orianna</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>41533</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Orianna'</description>
+  <highlighted_element>Orianna</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>41561</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ornn'</description>
+  <highlighted_element>Ornn</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>41722</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ornn'</description>
+  <highlighted_element>Ornn</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>41748</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rell'</description>
+  <highlighted_element>Rell</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>42319</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rell'</description>
+  <highlighted_element>Rell</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>42345</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Glasc'</description>
+  <highlighted_element>Glasc</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>42577</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Renekton'</description>
+  <highlighted_element>Renekton</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>42751</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Renekton'</description>
+  <highlighted_element>Renekton</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>42780</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sejuani'</description>
+  <highlighted_element>Sejuani</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>43157</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sejuani'</description>
+  <highlighted_element>Sejuani</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>43186</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>43552</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>43578</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Skarner'</description>
+  <highlighted_element>Skarner</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>43727</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Skarner'</description>
+  <highlighted_element>Skarner</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>43755</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Syndra'</description>
+  <highlighted_element>Syndra</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>44151</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Syndra'</description>
+  <highlighted_element>Syndra</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>44179</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Viego'</description>
+  <highlighted_element>Viego</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>45148</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Viego'</description>
+  <highlighted_element>Viego</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>45175</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Xayah'</description>
+  <highlighted_element>Xayah</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>45530</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Xayah'</description>
+  <highlighted_element>Xayah</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>45557</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yone'</description>
+  <highlighted_element>Yone</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>45912</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/champions_data.js</file>
+  <line>10</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/champions_data.js" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yone'</description>
+  <highlighted_element>Yone</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>45938</offset>
+  <length>4</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>5</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'ddragon'</description>
+  <highlighted_element>ddragon</highlighted_element>
+  <language>JSON</language>
+  <offset>3</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>38</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'ddragon'</description>
+  <highlighted_element>ddragon</highlighted_element>
+  <language>JSON</language>
+  <offset>7</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>46</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aatrox'</description>
+  <highlighted_element>Aatrox</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>47</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ahri'</description>
+  <highlighted_element>Ahri</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>48</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Alistar'</description>
+  <highlighted_element>Alistar</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>49</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ambessa'</description>
+  <highlighted_element>Ambessa</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>53</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Braum'</description>
+  <highlighted_element>Braum</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>55</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ezreal'</description>
+  <highlighted_element>Ezreal</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>64</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Maokai'</description>
+  <highlighted_element>Maokai</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>67</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Orianna'</description>
+  <highlighted_element>Orianna</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>68</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ornn'</description>
+  <highlighted_element>Ornn</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>71</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rell'</description>
+  <highlighted_element>Rell</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>72</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Renekton'</description>
+  <highlighted_element>Renekton</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>74</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sejuani'</description>
+  <highlighted_element>Sejuani</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>75</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Skarner'</description>
+  <highlighted_element>Skarner</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>77</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Syndra'</description>
+  <highlighted_element>Syndra</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>82</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Viego'</description>
+  <highlighted_element>Viego</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>83</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Xayah'</description>
+  <highlighted_element>Xayah</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>85</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yone'</description>
+  <highlighted_element>Yone</highlighted_element>
+  <language>JSON</language>
+  <offset>9</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>102</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Gragas'</description>
+  <highlighted_element>Gragas</highlighted_element>
+  <language>JSON</language>
+  <offset>26</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>127</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>129</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sivir'</description>
+  <highlighted_element>Sivir</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>133</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Aatrox'</description>
+  <highlighted_element>Aatrox</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>134</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Sejuani'</description>
+  <highlighted_element>Sejuani</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>137</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Orianna'</description>
+  <highlighted_element>Orianna</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>138</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'JarvanIV'</description>
+  <highlighted_element>JarvanIV</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>139</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>145</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Rell'</description>
+  <highlighted_element>Rell</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>153</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hwei'</description>
+  <highlighted_element>Hwei</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>154</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jhin'</description>
+  <highlighted_element>Jhin</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>157</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Renekton'</description>
+  <highlighted_element>Renekton</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>8</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>160</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Maokai'</description>
+  <highlighted_element>Maokai</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>161</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ahri'</description>
+  <highlighted_element>Ahri</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>163</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>164</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>168</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ezreal'</description>
+  <highlighted_element>Ezreal</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>169</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Alistar'</description>
+  <highlighted_element>Alistar</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>177</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>179</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>185</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Viego'</description>
+  <highlighted_element>Viego</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>187</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Yone'</description>
+  <highlighted_element>Yone</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>189</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Hwei'</description>
+  <highlighted_element>Hwei</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>190</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jhin'</description>
+  <highlighted_element>Jhin</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>195</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Braum'</description>
+  <highlighted_element>Braum</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>202</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Nidalee'</description>
+  <highlighted_element>Nidalee</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>204</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Jhin'</description>
+  <highlighted_element>Jhin</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>207</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ornn'</description>
+  <highlighted_element>Ornn</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>4</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>208</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Ambessa'</description>
+  <highlighted_element>Ambessa</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>210</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Skarner'</description>
+  <highlighted_element>Skarner</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>212</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Syndra'</description>
+  <highlighted_element>Syndra</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>6</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>214</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Corki'</description>
+  <highlighted_element>Corki</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_manifest.json</file>
+  <line>218</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_manifest.json" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'Xayah'</description>
+  <highlighted_element>Xayah</highlighted_element>
+  <language>JSON</language>
+  <offset>13</offset>
+  <length>5</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>90</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'ddragon'</description>
+  <highlighted_element>ddragon</highlighted_element>
+  <language>XML</language>
+  <offset>15</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>120</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'webcrypto'</description>
+  <highlighted_element>webcrypto</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>51</offset>
+  <length>9</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>126</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'ddragon'</description>
+  <highlighted_element>ddragon</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>33</offset>
+  <length>7</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>146</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="SpellCheckingInspection" severity="TYPO" attribute_key="TYPO">Spelling</problem_class>
+  <description>Typo: In word 'WEBCRYPTO'</description>
+  <highlighted_element>WEBCRYPTO</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>37</offset>
+  <length>9</length>
+</problem>
+</problems>

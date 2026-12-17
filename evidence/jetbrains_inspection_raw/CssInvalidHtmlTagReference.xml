@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>900</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssInvalidHtmlTagReference" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Invalid type selector</problem_class>
+  <description>Selector matches unknown element width</description>
+  <highlighted_element>width</highlighted_element>
+  <language>CSS</language>
+  <offset>43</offset>
+  <length>5</length>
+</problem>
+</problems>

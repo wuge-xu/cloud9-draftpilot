@@ -1,0 +1,25 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>270</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused method clearLastSlot</description>
+  <highlighted_element>clearLastSlot</highlighted_element>
+  <language>JavaScript</language>
+  <offset>4</offset>
+  <length>13</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/draft_engine.js</file>
+  <line>726</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/draft_engine.js" />
+  <problem_class id="JSUnusedGlobalSymbols" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Unused global symbol</problem_class>
+  <description>Unused property canonicalJson</description>
+  <highlighted_element>canonicalJson</highlighted_element>
+  <language>ECMAScript 6</language>
+  <offset>4</offset>
+  <length>13</length>
+</problem>
+</problems>

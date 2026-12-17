@@ -1,0 +1,305 @@
+{
+  "tool": "JetBrains IntelliJ IDEA Ultimate 2025.3",
+  "build_number": "IU-253.28294.334",
+  "install_path": "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3",
+  "inspected_at_utc": "2026-12-17T13:51:39Z",
+  "project_config_dir": ".idea/",
+  "profile": ".idea/inspectionProfiles/Project_Default.xml",
+  "scope_inspected": "docs/",
+  "raw_output_dir": "evidence/jetbrains_inspection_raw/",
+  "xml_report_files": [
+    "CssInvalidHtmlTagReference.xml",
+    "CssInvalidPseudoSelector.xml",
+    "CssNoGenericFontName.xml",
+    "CssNonIntegerLengthInPixels.xml",
+    "CssUnusedSymbol.xml",
+    "GrazieInspection.xml",
+    "HtmlFormInputWithoutLabel.xml",
+    "HtmlUnknownTarget.xml",
+    "JSUnresolvedReference.xml",
+    "JSUnusedGlobalSymbols.xml",
+    "SpellCheckingInspection.xml"
+  ],
+  "total_xml_findings": 394,
+  "error_severity_count": 1,
+  "warning_severity_count": 45,
+  "HtmlUnknownTarget_count": 1,
+  "HtmlFormInputWithoutLabel_count": 2,
+  "JsonStandardCompliance_count": 0,
+  "inspections": {
+    "CssInvalidHtmlTagReference": {
+      "count": 1,
+      "severities": {
+        "WARNING": 1
+      },
+      "samples": [
+        {
+          "file": "file://docs/index.html",
+          "line": 900,
+          "severity": "WARNING",
+          "description": "Selector matches unknown element width"
+        }
+      ]
+    },
+    "CssInvalidPseudoSelector": {
+      "count": 1,
+      "severities": {
+        "ERROR": 1
+      },
+      "samples": [
+        {
+          "file": "file://docs/index.html",
+          "line": 900,
+          "severity": "ERROR",
+          "description": "Unknown pseudo selector 'EXTERNAL_FRAGMENT' #loc"
+        }
+      ]
+    },
+    "CssNoGenericFontName": {
+      "count": 14,
+      "severities": {
+        "WARNING": 14
+      },
+      "samples": [
+        {
+          "file": "file://docs/index.html",
+          "line": 764,
+          "severity": "WARNING",
+          "description": "Font property font-family does not have generic default #loc"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 774,
+          "severity": "WARNING",
+          "description": "Font property font-family does not have generic default #loc"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 31,
+          "severity": "WARNING",
+          "description": "Font property font-family does not have generic default #loc"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 87,
+          "severity": "WARNING",
+          "description": "Font property font-family does not have generic default #loc"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 281,
+          "severity": "WARNING",
+          "description": "Font property font-family does not have generic default #loc"
+        }
+      ]
+    },
+    "CssNonIntegerLengthInPixels": {
+      "count": 3,
+      "severities": {
+        "WEAK WARNING": 3
+      },
+      "samples": [
+        {
+          "file": "file://docs/index.html",
+          "line": 61,
+          "severity": "WEAK WARNING",
+          "description": "Float px values may render differently on different browsers"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 205,
+          "severity": "WEAK WARNING",
+          "description": "Float px values may render differently on different browsers"
+        },
+        {
+          "file": "file://docs/proof.html",
+          "line": 57,
+          "severity": "WEAK WARNING",
+          "description": "Float px values may render differently on different browsers"
+        }
+      ]
+    },
+    "CssUnusedSymbol": {
+      "count": 25,
+      "severities": {
+        "WARNING": 25
+      },
+      "samples": [
+        {
+          "file": "file://docs/index.html",
+          "line": 99,
+          "severity": "WARNING",
+          "description": "Selector badge-warn is never used"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 213,
+          "severity": "WARNING",
+          "description": "Selector game-pill is never used"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 219,
+          "severity": "WARNING",
+          "description": "Selector game-pill is never used"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 241,
+          "severity": "WARNING",
+          "description": "Selector ban-slot is never used"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 253,
+          "severity": "WARNING",
+          "description": "Selector ban-slot is never used"
+        }
+      ]
+    },
+    "GrazieInspection": {
+      "count": 1,
+      "severities": {
+        "GRAMMAR_ERROR": 1
+      },
+      "samples": [
+        {
+          "file": "file://docs/index.html",
+          "line": 590,
+          "severity": "GRAMMAR_ERROR",
+          "description": "Two consecutive dots"
+        }
+      ]
+    },
+    "HtmlFormInputWithoutLabel": {
+      "count": 2,
+      "severities": {
+        "WARNING": 2
+      },
+      "samples": [
+        {
+          "file": "file://docs/index.html",
+          "line": 549,
+          "severity": "WARNING",
+          "description": "Missing associated label"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 650,
+          "severity": "WARNING",
+          "description": "Missing associated label"
+        }
+      ]
+    },
+    "HtmlUnknownTarget": {
+      "count": 1,
+      "severities": {
+        "WARNING": 1
+      },
+      "samples": [
+        {
+          "file": "file://docs/proof.html",
+          "line": 110,
+          "severity": "WARNING",
+          "description": "Cannot resolve file 'jetbrains-workflow.md'"
+        }
+      ]
+    },
+    "JSUnresolvedReference": {
+      "count": 14,
+      "severities": {
+        "WEAK WARNING": 14
+      },
+      "samples": [
+        {
+          "file": "file://docs/draft_engine.js",
+          "line": 5,
+          "severity": "WEAK WARNING",
+          "description": "Unresolved variable or type module #loc"
+        },
+        {
+          "file": "file://docs/draft_engine.js",
+          "line": 5,
+          "severity": "WEAK WARNING",
+          "description": "Unresolved variable or type module #loc"
+        },
+        {
+          "file": "file://docs/draft_engine.js",
+          "line": 6,
+          "severity": "WEAK WARNING",
+          "description": "Unresolved variable or type module #loc"
+        },
+        {
+          "file": "file://docs/champions_data.js",
+          "line": 4,
+          "severity": "WEAK WARNING",
+          "description": "Unresolved variable or type module #loc"
+        },
+        {
+          "file": "file://docs/champions_data.js",
+          "line": 4,
+          "severity": "WEAK WARNING",
+          "description": "Unresolved variable or type module #loc"
+        }
+      ]
+    },
+    "JSUnusedGlobalSymbols": {
+      "count": 2,
+      "severities": {
+        "WARNING": 2
+      },
+      "samples": [
+        {
+          "file": "file://docs/draft_engine.js",
+          "line": 270,
+          "severity": "WARNING",
+          "description": "Unused method clearLastSlot"
+        },
+        {
+          "file": "file://docs/draft_engine.js",
+          "line": 726,
+          "severity": "WARNING",
+          "description": "Unused property canonicalJson"
+        }
+      ]
+    },
+    "SpellCheckingInspection": {
+      "count": 330,
+      "severities": {
+        "TYPO": 330
+      },
+      "samples": [
+        {
+          "file": "file://docs/index.html",
+          "line": 328,
+          "severity": "TYPO",
+          "description": "Typo: In word 'ingame'"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 476,
+          "severity": "TYPO",
+          "description": "Typo: In word 'DRAFTPILOT'"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 484,
+          "severity": "TYPO",
+          "description": "Typo: In word 'webcrypto'"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 549,
+          "severity": "TYPO",
+          "description": "Typo: In word 'K'Sante'"
+        },
+        {
+          "file": "file://docs/index.html",
+          "line": 607,
+          "severity": "TYPO",
+          "description": "Typo: In word 'Sivir'"
+        }
+      ]
+    }
+  }
+}

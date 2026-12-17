@@ -1,0 +1,158 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>764</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family:var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>76</offset>
+  <length>23</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>774</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family:var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>183</offset>
+  <length>23</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>31</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--sans)</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>87</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>281</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>343</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>347</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>396</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>427</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>432</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>650</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family:var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>64</offset>
+  <length>23</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>24</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--sans)</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>42</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>6</offset>
+  <length>24</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>61</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="CssNoGenericFontName" severity="WARNING" attribute_key="WARNING_ATTRIBUTES">Missing generic font family name</problem_class>
+  <description>Font property font-family does not have generic default #loc</description>
+  <highlighted_element>font-family: var(--mono)</highlighted_element>
+  <language>CSS</language>
+  <offset>16</offset>
+  <length>24</length>
+</problem>
+</problems>

@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" href="data:," />
+  <title>DraftPilot — Official Sources &amp; IntelliJ Proof Ledger</title>
+  <style>
+    :root {
+      --bg: #070d16;
+      --panel: #0e1726;
+      --border: #23344f;
+      --text: #e6eef8;
+      --muted: #93a6c0;
+      --c9: #00aeef;
+      --green: #10b981;
+      --mono: "Cascadia Code", "Consolas", "Courier New", monospace;
+      --sans: "Segoe UI", system-ui, -apple-system, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: #070d16;
+      color: var(--text);
+      font-family: var(--sans);
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 20px 24px 40px; }
+    .hdr {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    .badge {
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-family: var(--mono);
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: #131f33;
+    }
+    .badge-ok { border-color: var(--green); color: #6ee7b7; background: rgba(16, 185, 129, 0.15); }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      margin-bottom: 16px;
+    }
+    h1 { margin: 0; font-size: 20px; }
+    h2 { margin: 0 0 10px; font-size: 15px; color: #7dd3fc; text-transform: uppercase; letter-spacing: 0.5px; }
+    table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    th, td { padding: 8px 10px; border-bottom: 1px solid var(--border); text-align: left; }
+    th { color: var(--muted); }
+    code, pre { font-family: var(--mono); font-size: 12px; }
+    pre {
+      background: #050a12;
+      border: 1px solid var(--border);
+      padding: 12px;
+      border-radius: 8px;
+      overflow-x: auto;
+      white-space: pre-wrap;
+      word-break: break-all;
+    }
+    a { color: var(--c9); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hdr">
+      <div>
+        <h1>DraftPilot — Official Sources, IntelliJ IDEA &amp; WebCrypto Proof Ledger</h1>
+        <div style="color:var(--muted);font-size:13px;">Cloud9 × JetBrains Hackathon (Category 2) · Spend: $0.00 · Zero Paid LLM/GRID Dependencies</div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;">
+        <span id="proof-webcrypto-badge" class="badge">Checking WebCrypto...</span>
+        <a href="index.html" class="badge" style="color:#e6eef8;">← Back to DraftPilot Coach</a>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>1. Live Riot Data Dragon Official Sources ($0.00 Read-Only HTTPS)</h2>
+      <div id="ddragon-meta" style="color:var(--muted);margin-bottom:10px;">Loading draft_manifest.json...</div>
+      <table id="sources-table">
+        <thead>
+          <tr><th>Source</th><th>URL</th><th>HTTP</th><th>Bytes</th><th>SHA-256</th></tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+
+    <div class="card">
+      <h2>2. Browser WebCrypto vs. Python Baseline SHA-256 Parity</h2>
+      <p style="color:var(--muted);margin-top:0;">
+        Recomputes canonical SHA-256 of the BO5 Game 5 Crisis coach report directly in your browser using <code>window.crypto.subtle.digest("SHA-256")</code> and compares it byte-for-byte against Python's <code>draft_manifest.json</code>.
+      </p>
+      <pre id="parity-box">Verifying...</pre>
+    </div>
+
+    <div class="card">
+      <h2>3. Real JetBrains IntelliJ IDEA 2025.3 Inspection Evidence</h2>
+      <p style="color:var(--muted);margin-top:0;">
+        Executed locally with installed <code>IntelliJ IDEA 2025.3 (IU-253.28294.334)</code> via <code>inspect.bat</code> against <code>.idea/</code> project configuration. See <a href="jetbrains-workflow.md">jetbrains-workflow.md</a>.
+      </p>
+      <pre id="jetbrains-box">Loading IntelliJ inspection summary...</pre>
+    </div>
+  </div>
+
+  <script src="draft_engine.js"></script>
+  <script>
+    (async function () {
+      const E = window.DraftPilotEngine;
+      const badge = document.getElementById("proof-webcrypto-badge");
+      try {
+        const res = await fetch("draft_manifest.json");
+        const manifest = await res.json();
+
+        const official = manifest.official_sources || {};
+        document.getElementById("ddragon-meta").textContent =
+          `Version: ${manifest.ddragon_version} | Champions: ${manifest.champion_count} | Fetched: ${official.fetched_at_utc || "N/A"} | Cost: $${manifest.cost_usd.toFixed(2)}`;
+
+        const tbody = document.querySelector("#sources-table tbody");
+        tbody.innerHTML = "";
+        for (const s of official.sources || []) {
+          const tr = document.createElement("tr");
+          tr.innerHTML = `
+            <td><strong>${s.name}</strong></td>
+            <td><code>${s.url}</code></td>
+            <td><span class="badge badge-ok">${s.http_status}</span></td>
+            <td>${s.bytes}</td>
+            <td><code>${s.sha256}</code></td>
+          `;
+          tbody.appendChild(tr);
+        }
+
+        const baseline = manifest.game5_crisis_baseline || {};
+        const computed = await E.webCryptoSha256Hex(baseline.report);
+        const match = computed === baseline.canonical_sha256;
+        badge.textContent = match ? "WEBCRYPTO SHA-256 VERIFIED" : "SHA-256 MISMATCH";
+        badge.className = "badge " + (match ? "badge-ok" : "");
+        document.getElementById("parity-box").textContent =
+          `Python manifest SHA-256 : ${baseline.canonical_sha256}\n` +
+          `Browser WebCrypto SHA256: ${computed}\n` +
+          `Byte-for-byte Parity    : ${match ? "PASS (IDENTICAL)" : "FAIL"}`;
+
+        document.getElementById("jetbrains-box").textContent = JSON.stringify(
+          manifest.jetbrains_inspection || {},
+          null,
+          2
+        );
+      } catch (err) {
+        badge.textContent = "Verification failed: " + err.message;
+      }
+    })();
+  </script>
+</body>
+</html>

@@ -1,0 +1,554 @@
+{
+  "schema": "draftpilot.manifest.v1",
+  "project": "DraftPilot (Cloud9 x JetBrains Category 2)",
+  "cost_usd": 0.0,
+  "ddragon_version": "16.24.1",
+  "data_source": "RIOT_DATA_DRAGON_CACHED",
+  "champion_count": 173,
+  "official_sources": {
+    "fetched_at_utc": "2026-12-17T13:43:58Z",
+    "cost_usd": 0.0,
+    "latest_version": "16.24.1",
+    "champion_count": 173,
+    "sources": [
+      {
+        "name": "Riot Data Dragon Versions",
+        "url": "https://ddragon.leagueoflegends.com/api/versions.json",
+        "http_status": 200,
+        "sha256": "fe8d5a851924f3f2f23a4d06917a646a9b8ad4d949fbc3d8b5c60837691d87dc",
+        "bytes": 5259
+      },
+      {
+        "name": "Riot Data Dragon Champions",
+        "url": "https://ddragon.leagueoflegends.com/cdn/16.24.1/data/en_US/champion.json",
+        "http_status": 200,
+        "sha256": "c47e02b044da40345fe32c66333c1784fc0c6a7ac95e114a70ef732f3ee9f540",
+        "bytes": 159011,
+        "version": "16.24.1",
+        "champion_count": 173
+      }
+    ]
+  },
+  "jetbrains_inspection": {
+    "tool": "JetBrains IntelliJ IDEA Ultimate 2025.3",
+    "build_number": "IU-253.28294.334",
+    "install_path": "C:\\Program Files\\JetBrains\\IntelliJ IDEA 2025.3",
+    "inspected_at_utc": "2026-12-17T13:51:39Z",
+    "project_config_dir": ".idea/",
+    "profile": ".idea/inspectionProfiles/Project_Default.xml",
+    "scope_inspected": "docs/",
+    "raw_output_dir": "evidence/jetbrains_inspection_raw/",
+    "xml_report_files": [
+      "CssInvalidHtmlTagReference.xml",
+      "CssInvalidPseudoSelector.xml",
+      "CssNoGenericFontName.xml",
+      "CssNonIntegerLengthInPixels.xml",
+      "CssUnusedSymbol.xml",
+      "GrazieInspection.xml",
+      "HtmlFormInputWithoutLabel.xml",
+      "HtmlUnknownTarget.xml",
+      "JSUnresolvedReference.xml",
+      "JSUnusedGlobalSymbols.xml",
+      "SpellCheckingInspection.xml"
+    ],
+    "total_xml_findings": 394,
+    "error_severity_count": 1,
+    "warning_severity_count": 45,
+    "HtmlUnknownTarget_count": 1,
+    "HtmlFormInputWithoutLabel_count": 2,
+    "JsonStandardCompliance_count": 0,
+    "inspections": {
+      "CssInvalidHtmlTagReference": {
+        "count": 1,
+        "severities": {
+          "WARNING": 1
+        },
+        "samples": [
+          {
+            "file": "file://docs/index.html",
+            "line": 900,
+            "severity": "WARNING",
+            "description": "Selector matches unknown element width"
+          }
+        ]
+      },
+      "CssInvalidPseudoSelector": {
+        "count": 1,
+        "severities": {
+          "ERROR": 1
+        },
+        "samples": [
+          {
+            "file": "file://docs/index.html",
+            "line": 900,
+            "severity": "ERROR",
+            "description": "Unknown pseudo selector 'EXTERNAL_FRAGMENT' #loc"
+          }
+        ]
+      },
+      "CssNoGenericFontName": {
+        "count": 14,
+        "severities": {
+          "WARNING": 14
+        },
+        "samples": [
+          {
+            "file": "file://docs/index.html",
+            "line": 764,
+            "severity": "WARNING",
+            "description": "Font property font-family does not have generic default #loc"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 774,
+            "severity": "WARNING",
+            "description": "Font property font-family does not have generic default #loc"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 31,
+            "severity": "WARNING",
+            "description": "Font property font-family does not have generic default #loc"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 87,
+            "severity": "WARNING",
+            "description": "Font property font-family does not have generic default #loc"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 281,
+            "severity": "WARNING",
+            "description": "Font property font-family does not have generic default #loc"
+          }
+        ]
+      },
+      "CssNonIntegerLengthInPixels": {
+        "count": 3,
+        "severities": {
+          "WEAK WARNING": 3
+        },
+        "samples": [
+          {
+            "file": "file://docs/index.html",
+            "line": 61,
+            "severity": "WEAK WARNING",
+            "description": "Float px values may render differently on different browsers"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 205,
+            "severity": "WEAK WARNING",
+            "description": "Float px values may render differently on different browsers"
+          },
+          {
+            "file": "file://docs/proof.html",
+            "line": 57,
+            "severity": "WEAK WARNING",
+            "description": "Float px values may render differently on different browsers"
+          }
+        ]
+      },
+      "CssUnusedSymbol": {
+        "count": 25,
+        "severities": {
+          "WARNING": 25
+        },
+        "samples": [
+          {
+            "file": "file://docs/index.html",
+            "line": 99,
+            "severity": "WARNING",
+            "description": "Selector badge-warn is never used"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 213,
+            "severity": "WARNING",
+            "description": "Selector game-pill is never used"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 219,
+            "severity": "WARNING",
+            "description": "Selector game-pill is never used"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 241,
+            "severity": "WARNING",
+            "description": "Selector ban-slot is never used"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 253,
+            "severity": "WARNING",
+            "description": "Selector ban-slot is never used"
+          }
+        ]
+      },
+      "GrazieInspection": {
+        "count": 1,
+        "severities": {
+          "GRAMMAR_ERROR": 1
+        },
+        "samples": [
+          {
+            "file": "file://docs/index.html",
+            "line": 590,
+            "severity": "GRAMMAR_ERROR",
+            "description": "Two consecutive dots"
+          }
+        ]
+      },
+      "HtmlFormInputWithoutLabel": {
+        "count": 2,
+        "severities": {
+          "WARNING": 2
+        },
+        "samples": [
+          {
+            "file": "file://docs/index.html",
+            "line": 549,
+            "severity": "WARNING",
+            "description": "Missing associated label"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 650,
+            "severity": "WARNING",
+            "description": "Missing associated label"
+          }
+        ]
+      },
+      "HtmlUnknownTarget": {
+        "count": 1,
+        "severities": {
+          "WARNING": 1
+        },
+        "samples": [
+          {
+            "file": "file://docs/proof.html",
+            "line": 110,
+            "severity": "WARNING",
+            "description": "Cannot resolve file 'jetbrains-workflow.md'"
+          }
+        ]
+      },
+      "JSUnresolvedReference": {
+        "count": 14,
+        "severities": {
+          "WEAK WARNING": 14
+        },
+        "samples": [
+          {
+            "file": "file://docs/draft_engine.js",
+            "line": 5,
+            "severity": "WEAK WARNING",
+            "description": "Unresolved variable or type module #loc"
+          },
+          {
+            "file": "file://docs/draft_engine.js",
+            "line": 5,
+            "severity": "WEAK WARNING",
+            "description": "Unresolved variable or type module #loc"
+          },
+          {
+            "file": "file://docs/draft_engine.js",
+            "line": 6,
+            "severity": "WEAK WARNING",
+            "description": "Unresolved variable or type module #loc"
+          },
+          {
+            "file": "file://docs/champions_data.js",
+            "line": 4,
+            "severity": "WEAK WARNING",
+            "description": "Unresolved variable or type module #loc"
+          },
+          {
+            "file": "file://docs/champions_data.js",
+            "line": 4,
+            "severity": "WEAK WARNING",
+            "description": "Unresolved variable or type module #loc"
+          }
+        ]
+      },
+      "JSUnusedGlobalSymbols": {
+        "count": 2,
+        "severities": {
+          "WARNING": 2
+        },
+        "samples": [
+          {
+            "file": "file://docs/draft_engine.js",
+            "line": 270,
+            "severity": "WARNING",
+            "description": "Unused method clearLastSlot"
+          },
+          {
+            "file": "file://docs/draft_engine.js",
+            "line": 726,
+            "severity": "WARNING",
+            "description": "Unused property canonicalJson"
+          }
+        ]
+      },
+      "SpellCheckingInspection": {
+        "count": 330,
+        "severities": {
+          "TYPO": 330
+        },
+        "samples": [
+          {
+            "file": "file://docs/index.html",
+            "line": 328,
+            "severity": "TYPO",
+            "description": "Typo: In word 'ingame'"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 476,
+            "severity": "TYPO",
+            "description": "Typo: In word 'DRAFTPILOT'"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 484,
+            "severity": "TYPO",
+            "description": "Typo: In word 'webcrypto'"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 549,
+            "severity": "TYPO",
+            "description": "Typo: In word 'K'Sante'"
+          },
+          {
+            "file": "file://docs/index.html",
+            "line": 607,
+            "severity": "TYPO",
+            "description": "Typo: In word 'Sivir'"
+          }
+        ]
+      }
+    }
+  },
+  "game5_crisis_baseline": {
+    "report": {
+      "schema": "draftpilot.coach_report.v1",
+      "ddragon_version": "16.24.1",
+      "data_source": "RIOT_DATA_DRAGON_CACHED",
+      "format_type": "BO5",
+      "blue_team": "Cloud9",
+      "red_team": "TL Honda",
+      "active_game_number": 5,
+      "fearless_locked_count": 40,
+      "fearless_locked_ids": [
+        "Aatrox",
+        "Ahri",
+        "Alistar",
+        "Ambessa",
+        "Ashe",
+        "Aurora",
+        "Azir",
+        "Braum",
+        "Caitlyn",
+        "Ezreal",
+        "Gnar",
+        "Jax",
+        "Jinx",
+        "KSante",
+        "Kaisa",
+        "Kalista",
+        "LeeSin",
+        "Leona",
+        "Maokai",
+        "Nautilus",
+        "Nocturne",
+        "Orianna",
+        "Ornn",
+        "Poppy",
+        "Rakan",
+        "Rell",
+        "Renekton",
+        "Rumble",
+        "Sejuani",
+        "Skarner",
+        "Sylas",
+        "Syndra",
+        "Taliyah",
+        "Thresh",
+        "Varus",
+        "Vi",
+        "Viego",
+        "Xayah",
+        "XinZhao",
+        "Yone"
+      ],
+      "highest_risk_role": "JUNGLE",
+      "role_risk_levels": {
+        "ADC": "MODERATE",
+        "JUNGLE": "CRITICAL",
+        "MID": "MODERATE",
+        "SUPPORT": "MODERATE",
+        "TOP": "HIGH"
+      },
+      "top_recommendations": [
+        {
+          "champion_id": "Camille",
+          "score": 66,
+          "primary_role": "TOP"
+        },
+        {
+          "champion_id": "Gragas",
+          "score": 66,
+          "primary_role": "TOP"
+        },
+        {
+          "champion_id": "Gwen",
+          "score": 66,
+          "primary_role": "TOP"
+        },
+        {
+          "champion_id": "Jayce",
+          "score": 66,
+          "primary_role": "TOP"
+        },
+        {
+          "champion_id": "MonkeyKing",
+          "score": 66,
+          "primary_role": "JUNGLE"
+        }
+      ],
+      "games": [
+        {
+          "game_number": 1,
+          "slots": [
+            "Sion",
+            "Nidalee",
+            "Viktor",
+            "Sivir",
+            "Nami",
+            "Camille",
+            "KSante",
+            "Aatrox",
+            "Sejuani",
+            "Vi",
+            "Azir",
+            "Orianna",
+            "JarvanIV",
+            "Corki",
+            "Lucian",
+            "Lulu",
+            "Kaisa",
+            "Jinx",
+            "Nautilus",
+            "Rell"
+          ]
+        },
+        {
+          "game_number": 2,
+          "slots": [
+            "Gwen",
+            "Lillia",
+            "Hwei",
+            "Jhin",
+            "Renata",
+            "Sion",
+            "Renekton",
+            "Gnar",
+            "LeeSin",
+            "Maokai",
+            "Ahri",
+            "Taliyah",
+            "Nidalee",
+            "Corki",
+            "Lucian",
+            "Lulu",
+            "Varus",
+            "Ezreal",
+            "Alistar",
+            "Rakan"
+          ]
+        },
+        {
+          "game_number": 3,
+          "slots": [
+            "Camille",
+            "Nidalee",
+            "Viktor",
+            "Corki",
+            "Nami",
+            "Gwen",
+            "Rumble",
+            "Jax",
+            "XinZhao",
+            "Viego",
+            "Sylas",
+            "Yone",
+            "Lillia",
+            "Hwei",
+            "Jhin",
+            "Renata",
+            "Kalista",
+            "Ashe",
+            "Leona",
+            "Braum"
+          ]
+        },
+        {
+          "game_number": 4,
+          "slots": [
+            "Sion",
+            "Nidalee",
+            "Viktor",
+            "Jhin",
+            "Nami",
+            "Camille",
+            "Ornn",
+            "Ambessa",
+            "Nocturne",
+            "Skarner",
+            "Aurora",
+            "Syndra",
+            "Lillia",
+            "Corki",
+            "Lucian",
+            "Lulu",
+            "Caitlyn",
+            "Xayah",
+            "Thresh",
+            "Poppy"
+          ]
+        },
+        {
+          "game_number": 5,
+          "slots": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        }
+      ]
+    },
+    "canonical_sha256": "dcd68f080efeba95f05185c95fe4229819338ef0bf3421fd15148b0a9b28c0c5"
+  }
+}

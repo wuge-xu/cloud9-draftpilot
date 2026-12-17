@@ -1,0 +1,37 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>61</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>0.5</highlighted_element>
+  <language>CSS</language>
+  <offset>22</offset>
+  <length>3</length>
+</problem><problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>205</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>0.6</highlighted_element>
+  <language>CSS</language>
+  <offset>22</offset>
+  <length>3</length>
+</problem>
+<problem>
+  <file>file://$PROJECT_DIR$/docs/proof.html</file>
+  <line>57</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/proof.html" />
+  <problem_class id="CssNonIntegerLengthInPixels" severity="WEAK WARNING" attribute_key="INFO_ATTRIBUTES">Non-integer length in pixels</problem_class>
+  <description>Float px values may render differently on different browsers</description>
+  <highlighted_element>0.5</highlighted_element>
+  <language>CSS</language>
+  <offset>103</offset>
+  <length>3</length>
+</problem>
+</problems>

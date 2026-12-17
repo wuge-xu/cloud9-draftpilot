@@ -1,0 +1,14 @@
+<problems is_local_tool="true">
+<problem>
+  <file>file://$PROJECT_DIR$/docs/index.html</file>
+  <line>900</line>
+  <module>cloud9_draftpilot</module>
+  <entry_point TYPE="file" FQNAME="file://$PROJECT_DIR$/docs/index.html" />
+  <problem_class id="CssInvalidPseudoSelector" severity="ERROR" attribute_key="ERRORS_ATTRIBUTES">Invalid pseudo-selector</problem_class>
+  <description>Unknown pseudo selector 'EXTERNAL_FRAGMENT' #loc</description>
+  <highlighted_element>EXTERNAL_FRAGMENT</highlighted_element>
+  <language>CSS</language>
+  <offset>49</offset>
+  <length>1</length>
+</problem>
+</problems>
