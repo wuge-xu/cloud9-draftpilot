@@ -15,10 +15,7 @@
 2. **Live Web App (GitHub Pages, `main /docs`)**: `https://wuge-xu.github.io/cloud9-draftpilot/`
    - **Official Proof & IntelliJ Ledger**: `https://wuge-xu.github.io/cloud9-draftpilot/proof.html`
    - **Canonical Manifest JSON**: `https://wuge-xu.github.io/cloud9-draftpilot/draft_manifest.json`
-3. **Demo Video (`<= 170s`, 1920×1080 H.264/AAC English-Narrated MP4)**:
-   - **Local Path**: `workspace/hackathon_mvps/cloud9_draftpilot/docs/demo/cloud9-draftpilot-demo.mp4`
-   - **GitHub Pages Direct MP4**: `https://wuge-xu.github.io/cloud9-draftpilot/demo/cloud9-draftpilot-demo.mp4`
-   - **YouTube Upload Tip (`< 3 minutes`)**: Upload `docs/demo/cloud9-draftpilot-demo.mp4` directly to YouTube (Unlisted or Public) and paste the YouTube URL into Devpost's required Video Demo field (video is ~80–100 seconds, well below Devpost's `< 3:00` limit).
+3. **[DraftPilot | Fearless Draft Game 5 Simulator Demo](https://www.youtube.com/watch?v=RlE2HfG_9hc)** is the public YouTube demo for Devpost (2 min 41 s, English narration).
 
 ---
 
